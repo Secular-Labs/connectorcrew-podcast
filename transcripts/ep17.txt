@@ -1,0 +1,53 @@
+ConnectorCrew.com: Connected to Claude but not working? How to find the fault
+Build Your Own Connector: a ConnectorCrew.com podcast, season 2, episode 7 of 10
+
+ConnectorCrew.com: Connected to Claude but not working? How to find the fault
+
+Welcome to Ready for Claude, season two of Build Your Own Connector, a podcast from ConnectorCrew.com. This is episode seven: connected to Claude, but not working? How to find the fault. A note before we start. This episode is read by a computer-generated voice, from a script written by our team. ConnectorCrew.com is a project of Secular Labs, and we are independent. We are not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory.
+
+
+The third message
+
+In episode one we met three messages. This episode is about the third: unexpected error while invoking tool, followed by the tool's name. Read it carefully, because it tells you a lot. The connection is fine. The login is fine. Claude's call reached your server, and your server returned an error for it. So this is not a network problem, and not a sign-in problem. The fault is inside the tool. That narrows the search a great deal.
+
+
+Step 1: the same call, outside Claude
+
+Step one: make the same call outside Claude. Open the MCP Inspector, the free test tool, and run the same tool, with the same input. Then compare. If you get the same error, the fault is in your tool, and you can fix it at your desk. If it works there, and fails in Claude, look at what differs. Often it is the input. Claude may have sent a value you did not expect: an empty field, a date in another form, a longer text. Sometimes it is the account that was signed in.
+
+
+Step 2: your own log, at that minute
+
+Step two: your own log. Find the tool's error in your server's log, at the minute of the failure. Then ask one question. Is it one user, or everyone? If it is one user, look at their data, their permissions, or their login. If it is everyone, look at your code, or at a service your tool depends on. This is why a useful error message matters so much. A tool that returns only, something went wrong, hides the answer from you, from Claude, and from the person waiting.
+
+
+Connected, but no tools in the chat
+
+A different complaint: it says connected, but there are no tools in the chat. Start with the simplest cause. Anthropic's page says that after connecting, the connector must be switched on for the conversation, from the plus menu. Many people miss that, and it costs them an hour. If the tools are still missing, check the tool definitions in the MCP Inspector. A definition that is not valid can keep your tools from appearing. Fix the definition, reconnect, and start a new chat.
+
+
+People report: old or missing tools
+
+Now two things people report, which we cannot confirm. One: an old tool list keeps showing after a tool was added, even after disconnecting and reconnecting. Two: the tools are listed in Settings, but are never offered in a chat, while the same server works in other programs. Some of these reports are still open, with many replies, so the cause may not be on your side. What can you try first? Remove the connector and add it again. Start a new chat. And if it stays, report it, with the details.
+
+
+After you are listed, Claude gives you numbers
+
+Once your connector is listed, you are no longer guessing. Claude's developer page gives you numbers. There is a health badge. Healthy means that request errors are two percent or less of your tool calls, over the last thirty days. Above two percent, it says worth a look. Above five percent, degraded. You also see the number of calls, the most common kinds of error, and the speed, for each Claude product. The numbers are in beta, and they can be a day behind. But they show you a problem before your users write to you.
+
+
+When to report to Anthropic, and with what
+
+When should you report to Anthropic, and with what? If a connection or a sign-in fails, the error shows a reference code. Copy it. Send it with your connector's address, and what your own log shows for that attempt. Report soon, because the code only works for a limited time. If a tool call fails, there is no reference code. Send the tool's name, the time of the failure, and your connector's address. The place is Anthropic's public issue tracker for Claude connectors. A report with these details is far more likely to get an answer.
+
+
+What ConnectorCrew.com does
+
+In the next episode: your listing. The name, the description, the privacy policy, and what is refused. A last word on who we are. ConnectorCrew.com is a free toolbox for people building MCP connectors: tools to plan, check and list one. We also keep a public directory of more than forty-four thousand public MCP connectors, read from the official registry every week. You can look up any connector there, and see its readiness score, its tools and their markings, whether it needs sign-in, and whether its owner is verified. So you can check a connector before you trust it. We publish our research openly, with the data. And if you would rather have a connector built for you, we build and test it, and hand over the code. You can set it up on your own hosting, or ask us for help.
+
+
+Do this from inside Claude
+
+From inside Claude, you can rule out the basics. Add ConnectorCrew.com from the Claude directory. Ask it to check that your connector follows the MCP protocol. Then ask it to list the tools your connector offers. If a tool is missing from that list, the fault is in your definitions, not in Claude. One limit. Our checks list your tools, and call none of them. So a fault inside a tool shows only when the tool runs, in your own test. Two cautions. A pass in our checks shows you are ready on the items a script can test. It is not a certification, and approval stays with Anthropic. And we are independent: ConnectorCrew.com is not affiliated with Anthropic. Thank you for listening. You will find everything at ConnectorCrew.com.
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.

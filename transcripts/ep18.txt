@@ -1,0 +1,53 @@
+ConnectorCrew.com: Your Claude listing: name, description, privacy policy and what is refused
+Build Your Own Connector: a ConnectorCrew.com podcast, season 2, episode 8 of 10
+
+ConnectorCrew.com: Your Claude listing: name, description, privacy policy and what is refused
+
+Welcome to Ready for Claude, season two of Build Your Own Connector, a podcast from ConnectorCrew.com. This is episode eight: your Claude listing. The name, the description, the privacy policy, and what is refused. A note before we start. This episode is read by a computer-generated voice, from a script written by our team. ConnectorCrew.com is a project of Secular Labs, and we are independent. We are not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory.
+
+
+What a person sees before they connect
+
+So far this season has been about making the connector work. This episode is about how it looks. Think of a person browsing the Claude directory. What do they see, before they connect? A name. One line under it. A description. An icon. And a label, Community or Verified. That is all a stranger has, to decide whether to trust your connector with their work. You write almost all of it yourself, in the submission form. So it deserves an hour of care.
+
+
+The limits
+
+Here are the limits Anthropic sets. The name: up to one hundred characters. The one line: up to two hundred. The description: up to two thousand. Categories: between one and five. Two more facts matter. You write the description, and Anthropic cannot edit it for you. So a spelling mistake stays until you fix it. And the address of your listing page, the short name at the end of the link, is permanent once you publish. Choose it as carefully as you chose your domain.
+
+
+Have these ready
+
+Have five things ready before you open the form. A documentation page. Anthropic says a help article, or a blog post, is enough, and it must be public by the day you publish. A privacy policy page. A support contact. An icon. And a main contact: a real person, because if a reviewer needs anything, this is who they write to. If that address is an unread mailbox, your review can wait for an answer that never comes.
+
+
+The name: what happened to us
+
+Now the name, and what happened to us. We submitted our connector under our plain name. About seven minutes later, an automatic answer came back. It said the name was reserved, was another company's brand, or was too close to another listing. We searched the directory, and found no listing with our name. So what did we do? We proved that we own our domain, by adding a record to our DNS. We renamed the listing, to our name with dot com. And we resubmitted. It was approved about ten minutes later.
+
+
+You are the publisher
+
+Who may list a connector? The publisher of the service. Anthropic's checklist says your connector should call your own service, or one that you are legitimately allowed to pass on. And the connector's address should match your service. The form asks about this directly: is the service your own, a partner's with permission, or someone else's that you do not control? So if an agency builds your connector, it should still sit on your domain, and be submitted in your name.
+
+
+What is not accepted
+
+Some connectors are not accepted at all, however well they are built. Anthropic names two kinds. Connectors that transfer money, cryptocurrency or other financial assets. And connectors that generate images, video or audio with AI models. Tools that produce diagrams, charts or screen mock-ups are allowed. And remember the rule from episode six: descriptions that promote products or services are refused. If your idea falls in one of these, it is better to know before you build.
+
+
+We found: what makes a listing easy to find
+
+What makes a listing easy to find? We studied the official MCP Registry, which is a different list from the Claude directory, but the lesson carries over. Sixty-four percent of listed connectors give no source link. Eight hundred and thirty share their title with at least one other connector. And more than two thousand five hundred descriptions stop exactly at the registry's limit, so they were cut off. The advice is simple. Use a title nobody else has. Give a website. And say what is specific about your connector, not that it is an MCP server.
+
+
+What ConnectorCrew.com does
+
+In the next episode: getting listed. The checklist, the form, the approval, and the day it appears. A last word on who we are. ConnectorCrew.com is a free toolbox for people building MCP connectors: tools to plan, check and list one. We also keep a public directory of more than forty-four thousand public MCP connectors, read from the official registry every week. You can look up any connector there, and see its readiness score, its tools and their markings, whether it needs sign-in, and whether its owner is verified. So you can check a connector before you trust it. We publish our research openly, with the data. And if you would rather have a connector built for you, we build and test it, and hand over the code. You can set it up on your own hosting, or ask us for help.
+
+
+Do this from inside Claude
+
+From inside Claude, you can prepare the listing. Add ConnectorCrew.com from the Claude directory. Ask it to check the listing prerequisites for your domain. It looks for the pages a directory expects, such as a privacy policy and a contact. Then ask it to search the MCP registry for connectors with a name like yours. One limit. We search the official registry. The Claude directory cannot be searched from outside, so look for your name there yourself. Two cautions. A pass in our checks shows you are ready on the items a script can test. It is not a certification, and approval stays with Anthropic. And we are independent: ConnectorCrew.com is not affiliated with Anthropic. Thank you for listening. You will find everything at ConnectorCrew.com.
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.

@@ -1,5 +1,5 @@
 ConnectorCrew.com: How to test an MCP connector: protocol and each assistant's rules
-Build Your Own Connector: a ConnectorCrew.com podcast, episode 5
+Build Your Own Connector: a ConnectorCrew.com podcast, episode 5 of 10
 
 ConnectorCrew.com: How to test an MCP connector: protocol and each assistant's rules
 

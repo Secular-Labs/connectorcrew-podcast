@@ -1,0 +1,58 @@
+ConnectorCrew.com: Claude sign-in, part 1: can Claude find your login?
+Build Your Own Connector: a ConnectorCrew.com podcast, season 2, episode 3 of 10
+
+ConnectorCrew.com: Claude sign-in, part 1: can Claude find your login?
+
+Welcome to Ready for Claude, season two of Build Your Own Connector, a podcast from ConnectorCrew.com. This is episode three: Claude sign-in, part one. Can Claude find your login? A note before we start. This episode is read by a computer-generated voice, from a script written by our team. ConnectorCrew.com is a project of Secular Labs, and we are independent. We are not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory.
+
+
+Skip this if your connector is public
+
+A word first on who this episode is for. If your connector gives only public information, you can skip it. Claude accepts a connector with no sign-in. Ours has none. But if your tools act on a user's own account, their orders, their files, their messages, then Anthropic asks for the standard way to sign in, which is called OAuth two point zero. This episode and the next are about making that work with Claude. This one is the first half: can Claude even find your login?
+
+
+The first question Claude asks
+
+When Claude meets a server that needs sign-in, it asks a simple question first. Where do I send this person to sign in? Nobody has told it. So Claude finds out, by reading small public files on your server. This step is called OAuth discovery. Notice that nobody has signed in yet. Claude is only reading what you publish to everyone. If this step fails, the person never sees a login page, and Claude often reports that it could not reach your server at all.
+
+
+Three public answers
+
+Claude looks for three public answers. One: when Claude calls your server without a login, your server answers that sign-in is needed, and points to a small public file. Two: that file gives the connector's full address, and names the login server. Three: the login server publishes its own details. Where to log in. A standard protection for the login. And a way for Claude to register itself. Three answers, each a few lines long. Most frameworks produce them once sign-in is configured.
+
+
+We found: most servers get it right
+
+How well do real servers do this? We checked. We drew seven hundred servers at random from the official registry. Two hundred and thirty-four of them asked for sign-in. Of those, one hundred and ninety-six published everything on the list. That is eighty-four percent. So most get it right. And where it goes wrong, it goes wrong early. Once a server gives the first two answers correctly, the rest nearly always pass. We read public files only. We never signed in.
+
+
+The one-line fault
+
+Here is the most common fault that is easy to fix. In that public file, there is a line that names the connector. Nine servers put the site's home address there. It should be the connector's full address, including the part after the slash. On the slide you can see both. It is one line. And it matters, because Claude uses that address to say which connector a login is for. If the address is wrong, the login can be refused later, for a reason that is hard to see.
+
+
+No signal at all
+
+Eighteen servers did something different. They refused the request, with no standard sign-in signal at all. Many of them probably expect a fixed key instead. That can work in one case. When a person adds a custom connector themselves, Claude lets them type in a fixed key. But for a listing in the directory, where sign-in is needed, Anthropic asks for OAuth two point zero. So if you plan to be listed, a fixed key alone will not carry you.
+
+
+You only need one of the two
+
+One detail saves people a lot of worry. For the login server's details, there are two standard places to publish them. Claude tries the first, and if it is not there, falls back to the second. One of them answering is enough. Anthropic's page says that many well-known login products publish only the second. So a not-found answer on one of them is expected, and is not a fault. One more thing. If your connector's address has a path after the slash, the address of the first file carries that path as well.
+
+
+Check from outside
+
+How do you check your own? From outside. Use a public network, not a tool that runs inside your own platform. The reason is this. A proxy, or a hosting layer in front of your server, can change the answer on the way out. It can drop the pointer to your public file, or rename it, or refuse the request before it reaches your application. Inside, everything looks right. Outside, Claude sees something else. And check the address people will really type.
+
+
+What ConnectorCrew.com does
+
+In the next episode: discovery passes, and the login still fails. Why the login stops halfway. A last word on who we are. ConnectorCrew.com is a free toolbox for people building MCP connectors: tools to plan, check and list one. We also keep a public directory of more than forty-four thousand public MCP connectors, read from the official registry every week. You can look up any connector there, and see its readiness score, its tools and their markings, whether it needs sign-in, and whether its owner is verified. So you can check a connector before you trust it. We publish our research openly, with the data. And if you would rather have a connector built for you, we build and test it, and hand over the code. You can set it up on your own hosting, or ask us for help.
+
+
+Do this from inside Claude
+
+You can run this check from inside Claude. Add ConnectorCrew.com from the Claude directory. Give it your connector's address, and ask it to check the sign-in. It reads the same public files that Claude reads, from outside your network, and tells you which of the answers is missing or wrong. One limit, and it is an important one. This checks discovery only. It does not sign in. So it cannot see your login page, or what happens after it. That is the next episode. Two cautions. A pass in our checks shows you are ready on the items a script can test. It is not a certification, and approval stays with Anthropic. And we are independent: ConnectorCrew.com is not affiliated with Anthropic. Thank you for listening. You will find everything at ConnectorCrew.com.
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.

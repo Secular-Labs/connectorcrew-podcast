@@ -1,0 +1,53 @@
+ConnectorCrew.com: What Claude asks of an MCP connector, and where people get stuck
+Build Your Own Connector: a ConnectorCrew.com podcast, season 2, episode 1 of 10
+
+ConnectorCrew.com: What Claude asks of an MCP connector, and where people get stuck
+
+Welcome to Ready for Claude, season two of Build Your Own Connector, a podcast from ConnectorCrew.com. This is episode one: what Claude asks of an MCP connector, and where people get stuck. A note before we start. This episode is read by a computer-generated voice, from a script written by our team. ConnectorCrew.com is a project of Secular Labs, and we are independent. We are not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory.
+
+
+It works on your desk. Then you add it to Claude.
+
+Welcome to season two. Season one showed how to build an MCP connector. This season is about one assistant: Claude. Here is the situation many builders describe. The connector works on their own computer. It passes its tests. Then they add it to Claude, and something fails. In this season we take those problems one by one. For each, we look at three things. What Anthropic's own pages say. What people report in public forums, which is not always confirmed. And what we found in our own studies, and with our own listing.
+
+
+Three ways into Claude
+
+There are three ways a connector gets into Claude. The first is a custom connector. You add it yourself, by typing its address. Anthropic has not reviewed it. The second is a Community listing. Your connector is in the Claude directory, where anyone can find it, after an automatic scan. The third is a Verified listing. Anthropic has tested its tools, and it shows a checkmark. All three use the same technology, and the tools run the same way. So everything you fix for a custom connector also counts for a listing.
+
+
+What Anthropic asks before you submit
+
+What does Anthropic ask, before you submit? Six things. Your server is remote, and reachable over HTTPS. Sign-in works for Claude, or there is no sign-in, which is fine for public information. Every tool has a title, and a marking that says it is read-only, or destructive. You have tested it in Claude yourself. You have your listing materials: a documentation page, a privacy policy, a support contact and an icon. And you submit from a paid Claude plan. That is the whole list. Each item gets its own episode.
+
+
+Where people get stuck, in order
+
+Where do people get stuck? In five places, and they come in a fixed order, because Claude meets them one after another. One: Claude cannot reach the server at all. Two: it reaches the server, but cannot find out how to sign in. Three: the login starts, but does not finish. Four: everything connects, and then a tool call fails, or the tools never appear in the chat. Five: the review asks for changes. If you know which of the five you are in, you know where to look.
+
+
+The three messages Claude shows
+
+Claude shows three messages, and each one points to a different part of the problem. The first says: could not reach the MCP server. The first contact failed. Despite the wording, that is not always a network fault. We cover it in episodes three and five. The second says: authorization with the MCP server failed. The login started, and then stopped. That is episode four. The third says: unexpected error while invoking tool. You are connected, and one of your tools returned an error. That is episode seven.
+
+
+There is no test copy of Claude
+
+One fact surprises people. There is no test copy of Claude. Anthropic's page says it plainly: you test in the real thing. You add your server to Claude as a custom connector, and you call every tool from a conversation. Next to that, run the same tools in the MCP Inspector, which is a free test tool. When the two disagree, you have learned something. The submission form asks you to confirm that you have done this, so it is not optional.
+
+
+This season
+
+Here is the season. Episode two: the safety markings Claude asks for on every tool. Episodes three and four: sign-in. First, can Claude find your login. Then, why the login stops halfway. Episode five: why Claude cannot reach your server. Episode six: tools Claude will actually use. Episode seven: connected, but not working. Episode eight: your listing, and what is refused. Episode nine: getting listed, from the checklist to the day it appears, told from our own listing. And episode ten: what to do after you are listed.
+
+
+What ConnectorCrew.com does
+
+In the next episode: the safety markings Claude asks for on every tool, and what we found when we checked real servers. A last word on who we are. ConnectorCrew.com is a free toolbox for people building MCP connectors: tools to plan, check and list one. We also keep a public directory of more than forty-four thousand public MCP connectors, read from the official registry every week. You can look up any connector there, and see its readiness score, its tools and their markings, whether it needs sign-in, and whether its owner is verified. So you can check a connector before you trust it. We publish our research openly, with the data. And if you would rather have a connector built for you, we build and test it, and hand over the code. You can set it up on your own hosting, or ask us for help.
+
+
+Do this from inside Claude
+
+Here is something you can do today, from inside Claude. Add ConnectorCrew.com from the Claude directory. Then ask two things. First: what does the Claude directory ask of a connector? You get the requirements, with the date we last read them. Second, give it your own connector's address, and ask whether it is ready for the Claude directory. Our checks read your server from outside. They cannot see inside Claude, so they do not replace your own test there. Two cautions. A pass in our checks shows you are ready on the items a script can test. It is not a certification, and approval stays with Anthropic. And we are independent: ConnectorCrew.com is not affiliated with Anthropic. Thank you for listening. You will find everything at ConnectorCrew.com.
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.

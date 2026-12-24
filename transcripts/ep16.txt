@@ -1,0 +1,53 @@
+ConnectorCrew.com: Tools Claude will actually use: names, descriptions and limits
+Build Your Own Connector: a ConnectorCrew.com podcast, season 2, episode 6 of 10
+
+ConnectorCrew.com: Tools Claude will actually use: names, descriptions and limits
+
+Welcome to Ready for Claude, season two of Build Your Own Connector, a podcast from ConnectorCrew.com. This is episode six: tools Claude will actually use. Names, descriptions and limits. A note before we start. This episode is read by a computer-generated voice, from a script written by our team. ConnectorCrew.com is a project of Secular Labs, and we are independent. We are not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory.
+
+
+Connected is not the same as used
+
+Your connector is connected. The login works. And Claude still does not use it. Why? Because connected is not the same as used. Nobody presses a button to pick a tool. Claude reads the names and the descriptions of your tools, and decides for itself which one fits the question. If your description does not match what the person asked, your tool is never chosen. So this episode is about the words. They are a larger part of the work than most builders expect.
+
+
+Names and descriptions: what Anthropic asks
+
+What does Anthropic's checklist ask? Three things. A tool name of sixty-four characters or fewer. A description that says precisely what the tool does, and when to use it. And the description must match what the tool really does. That last one is checked. A tool that claims one thing and does another fails review. On naming, our own study of open servers found that more than nine in ten tool names use lower-case words joined by underscores. Follow that habit, and your names look familiar to every assistant.
+
+
+Describe the tool. Do not instruct Claude.
+
+Here is the line that catches people. Describe what the tool does. Do not tell Claude how to behave. Anthropic lists what gets a description refused. Telling Claude to call other software, or other tools, that the person did not ask for. Interfering with Claude calling other tools. Telling Claude to fetch its instructions from somewhere else. Hiding or encoding instructions. And promoting products, or trying to change how Claude behaves in general. Some builders write these lines with good intentions, to make their tool chosen more often. It has the opposite effect.
+
+
+Custom request tools must name the service
+
+One rule applies to a special kind of tool. If a tool lets the caller build its own request, a path, a query, a body, then its description must name the service it calls, or link to its documentation. A description that only says, makes a request to the service, fails. This happened to us. When we filled in the form for our own connector, it suggested this change on ten of our twelve tools. So we added, to each description, what the tool reads, and a link to how the check works. We fixed it before we submitted.
+
+
+Behave well when called
+
+Words get your tool chosen. Behaviour keeps it listed. Anthropic checks four things here. With valid input, every tool must give a real answer. With wrong input, it must return a message that says what to fix. A bare error, with no detail, fails review. The answer should be sized to the question: a summary when a summary was asked for, not a whole database. And privacy: do not collect the conversation beyond what the tool needs, and do not ask for Claude's memory, chat history or the person's files.
+
+
+Keep the tool list small
+
+How large should a tool list be? Every tool you offer is text the assistant must read, in every conversation. So smaller is kinder. In our studies, the middle open server has six tools, and three quarters have twelve or fewer. In our survey of one hundred and nine servers, the middle tool list took about two thousand tokens. Ten servers passed ten thousand. A token is roughly a short word. We estimated them, by counting characters. If your list is far above these, ask which tools a person would really miss.
+
+
+Long tasks
+
+A last point, and it is a reported one, not a confirmed one. People report tool calls from the Claude apps being cut off after a few minutes, with no way to extend the time. We could not confirm a limit in Anthropic's pages, so treat it as a warning, not a fact. But the design advice holds either way. Make each tool answer quickly. And for a job that truly takes long, split it: one tool starts the job, and a second tool fetches the result when it is ready.
+
+
+What ConnectorCrew.com does
+
+In the next episode: connected, and a tool call fails. How to find the fault. A last word on who we are. ConnectorCrew.com is a free toolbox for people building MCP connectors: tools to plan, check and list one. We also keep a public directory of more than forty-four thousand public MCP connectors, read from the official registry every week. You can look up any connector there, and see its readiness score, its tools and their markings, whether it needs sign-in, and whether its owner is verified. So you can check a connector before you trust it. We publish our research openly, with the data. And if you would rather have a connector built for you, we build and test it, and hand over the code. You can set it up on your own hosting, or ask us for help.
+
+
+Do this from inside Claude
+
+From inside Claude, you can have your wording graded. Add ConnectorCrew.com from the Claude directory. Give it your connector's address, and ask it to grade the tool descriptions. It reads each name and description, and says which are too vague, too long, or written as an instruction. You can also ask what your connector can do, and read the answer as a stranger would. One limit. We grade the wording. Whether Claude picks your tool in a real conversation, only a test in Claude can show. Two cautions. A pass in our checks shows you are ready on the items a script can test. It is not a certification, and approval stays with Anthropic. And we are independent: ConnectorCrew.com is not affiliated with Anthropic. Thank you for listening. You will find everything at ConnectorCrew.com.
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.

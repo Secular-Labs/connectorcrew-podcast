@@ -1,0 +1,53 @@
+ConnectorCrew.com: Safety markings Claude asks for on every tool
+Build Your Own Connector: a ConnectorCrew.com podcast, season 2, episode 2 of 10
+
+ConnectorCrew.com: Safety markings Claude asks for on every tool
+
+Welcome to Ready for Claude, season two of Build Your Own Connector, a podcast from ConnectorCrew.com. This is episode two: the safety markings Claude asks for on every tool. A note before we start. This episode is read by a computer-generated voice, from a script written by our team. ConnectorCrew.com is a project of Secular Labs, and we are independent. We are not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory.
+
+
+What a marking is
+
+Let us start with what a marking is. It is one word on a tool, that says: this tool only reads, or this tool can change or delete something. Why does Claude care? Because Claude can use the marking to decide when to ask the person first. A read-only tool can run without asking each time. A destructive tool can ask for confirmation. Whether Claude really asks also depends on the user's settings, and their organisation's. But without a marking, Claude has nothing to go on.
+
+
+What Anthropic asks of every tool
+
+What does Anthropic ask? Its checklist says every tool must have a title, and the marking that applies. Read-only, set to true, on tools that only read. Destructive, set to true, on tools that change or delete data. This is the first thing the submission form checks. It reads your tools from your server, groups them into read and write, and flags every tool that is missing a title or a marking. You then fix them on your server, before you can go on.
+
+
+We found: most servers miss at least one
+
+How common is the gap? We checked. In December twenty twenty-six we drew two hundred servers at random from the official MCP Registry. One hundred and nine answered with a list of tools. Of those, sixty-four had at least one tool without a title, or without a marking the rules ask for. The most common gap was the destructive marking: fifty-seven servers left it unset on at least one tool. And forty-five servers had no gap at all. So it can be done, and many do it.
+
+
+We found: servers mark every tool, or none
+
+Then we looked at every open server we could read: more than twenty-six thousand servers, and three hundred and thirty-five thousand tools. The pattern is all or nothing. About sixty-four percent of servers mark every tool. About twenty-nine percent mark none. Very few sit in between. That tells us the starting template decides. Servers updated in December mark every tool about twice as often as those last updated before July. And about two thousand servers have tools named create, send, delete or update, and mark none of them.
+
+
+Before and after: a cancel tool
+
+Here is the fix, on one tool. Before: a tool named cancel order, with a description, and nothing else. After: the same tool, with a title, cancel order, and three markings. Read-only: false. Destructive: true, because cancelling cannot be undone. Open-world: false, because the tool acts only on your own system. Claude asks for the first two. ChatGPT asks for all three, each set to true or false. So set all three, and you meet both. It is a few words per tool.
+
+
+One tool must not both read and write
+
+Now a rule that people miss. One tool must not both read and write. Some servers offer a single catch-all tool, which can fetch information, and can also change things, depending on what you pass in. Anthropic's checklist says that such a tool is refused. The fix is to split it. One read-only tool, and one or more write tools. Better still, separate tools for create, update and delete. And note this: explaining the difference inside the description does not satisfy the rule. They must be separate tools.
+
+
+Two habits
+
+Two habits will keep you safe. First: unset is not the same as false. If you leave a value out, the assistant is told nothing. So set each value on purpose. Second: check again after every release. A marking can quietly disappear when the code changes, and nobody notices until a review. And mark honestly. Anything that cancels, deletes, overwrites, or sends something that cannot be recalled, is destructive. A marking is a promise to the person using your connector.
+
+
+What ConnectorCrew.com does
+
+In the next episode: sign-in. Can Claude find out how your users log in? A last word on who we are. ConnectorCrew.com is a free toolbox for people building MCP connectors: tools to plan, check and list one. We also keep a public directory of more than forty-four thousand public MCP connectors, read from the official registry every week. You can look up any connector there, and see its readiness score, its tools and their markings, whether it needs sign-in, and whether its owner is verified. So you can check a connector before you trust it. We publish our research openly, with the data. And if you would rather have a connector built for you, we build and test it, and hand over the code. You can set it up on your own hosting, or ask us for help.
+
+
+Do this from inside Claude
+
+You can check all of this from inside Claude. Add ConnectorCrew.com from the Claude directory. Then give it your connector's address, and ask it to check the server against the Claude directory rules. You get every tool, with its title and its markings, and what is missing. If you have not deployed yet, paste your tool list and ask it to check the definitions. One limit: we check that titles and markings are set. We cannot tell whether they are true. Only you know what your tool really does. Two cautions. A pass in our checks shows you are ready on the items a script can test. It is not a certification, and approval stays with Anthropic. And we are independent: ConnectorCrew.com is not affiliated with Anthropic. Thank you for listening. You will find everything at ConnectorCrew.com.
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.

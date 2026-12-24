@@ -1,5 +1,5 @@
 ConnectorCrew.com: How to test an MCP connector: sign-in and security
-Build Your Own Connector: a ConnectorCrew.com podcast, episode 4
+Build Your Own Connector: a ConnectorCrew.com podcast, episode 4 of 10
 
 ConnectorCrew.com: How to test an MCP connector: sign-in and security
 

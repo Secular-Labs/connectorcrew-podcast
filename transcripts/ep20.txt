@@ -1,0 +1,53 @@
+ConnectorCrew.com: After you are listed in Claude: staying listed and being found
+Build Your Own Connector: a ConnectorCrew.com podcast, season 2, episode 10 of 10
+
+ConnectorCrew.com: After you are listed in Claude: staying listed and being found
+
+Welcome to Ready for Claude, season two of Build Your Own Connector, a podcast from ConnectorCrew.com. This is episode ten: after you are listed in Claude. Staying listed, and being found. A note before we start. This episode is read by a computer-generated voice, from a script written by our team. ConnectorCrew.com is a project of Secular Labs, and we are independent. We are not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory.
+
+
+Listed is the start
+
+Your connector is in the Claude directory. Well done. This last episode is about what comes next, because listed is the start, not the end. When you submitted, you agreed to three things. To keep your connector secure and working. To respond to security issues promptly. And to keep its descriptions and documentation accurate. Those are promises to the people who connect. Here are five things to do, so that you keep them without thinking about it every day.
+
+
+Step 1: check again after every release
+
+Step one: check again after every release. The faults we covered this season come back quietly. A marking disappears when someone changes the code. A public sign-in file breaks when the hosting changes. A new tool arrives without a title. None of these stops your connector from running on your desk. So nobody notices. Make it a habit: after every release, run the same checks that you ran before you submitted. It takes two minutes, and it is the most useful habit on this list.
+
+
+Step 2: watch your numbers in Claude
+
+Step two: watch your numbers. Once you are published, Claude's developer portal shows them. A health badge: healthy at two percent request errors or less, and degraded above five. The number of Claude accounts that made at least one tool call in the last thirty days. The most common kinds of error, over one day, seven days and thirty days. And your rank among published connectors. The numbers are in beta. They can be a day behind, and they count use from Claude only. Look at them once a week.
+
+
+Step 3: keep the listing current
+
+Step three: keep the listing current. Your product will change. New tools, a new name for a feature, a new support address. When it does, change the listing too. Anthropic's page explains how an edit works. Your edit goes to review. And while it is reviewed, the live listing stays as it was. So an edit does not take you out of the directory. The address of the listing does not change. An out-of-date listing is the easiest way to lose a person's trust.
+
+
+Step 4: be found in more places
+
+Step four: be found in more places. Claude's directory is one list. There are others. Start with the official MCP Registry. Publishing there is free, and you prove that you own your domain. Several other directories read from that registry, so one entry travels a long way. Use the same name, the same description and the same links everywhere, so that people, and assistants, can tell that it is one connector. Season one, episode eight, shows the registry step by step.
+
+
+Step 5: claim your page in our directory
+
+Step five is ours, and I will keep it short. ConnectorCrew.com keeps a public directory of more than forty-four thousand connectors, read from the official registry every week. If yours is in the registry, it probably has a page there already. Find it, and choose the link that asks: is this yours? Prove it. It is free. Then your page shows that its owner is verified. Be clear what that means. We confirmed who controls the connector. It does not mean the connector is good, or safe, or approved by anyone.
+
+
+Towards Verified
+
+Many people ask how to become Verified. Anthropic's answer is plain. There is no application. Anthropic chooses listings that it judges highly useful to Claude users, and reviews them more closely. The label is a quality signal for the people browsing. Your tools run the same way under either label. So there is nothing to apply for, and no trick. The work is the same as everything in this episode. Keep the connector healthy. Keep the listing accurate. And make something that people use.
+
+
+What ConnectorCrew.com does
+
+That is the last episode of season two. A last word on who we are. ConnectorCrew.com is a free toolbox for people building MCP connectors: tools to plan, check and list one. We also keep a public directory of more than forty-four thousand public MCP connectors, read from the official registry every week. You can look up any connector there, and see its readiness score, its tools and their markings, whether it needs sign-in, and whether its owner is verified. So you can check a connector before you trust it. We publish our research openly, with the data. And if you would rather have a connector built for you, we build and test it, and hand over the code. You can set it up on your own hosting, or ask us for help.
+
+
+Do this from inside Claude
+
+Here is how to make step one easy. Add ConnectorCrew.com from the Claude directory. After each release, give it your connector's address, and ask whether it is still ready for the Claude directory. Then ask it to find your connector in the MCP registry, and see what a stranger sees. One limit. Our checks cannot see your numbers in Claude's portal. Only you can. That is the end of season two. We hope it helps you get your connector listed, and keep it there. Two cautions. A pass in our checks shows you are ready on the items a script can test. It is not a certification, and approval stays with Anthropic. And we are independent: ConnectorCrew.com is not affiliated with Anthropic. Thank you for listening. You will find everything at ConnectorCrew.com.
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.
