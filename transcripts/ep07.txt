@@ -1,0 +1,53 @@
+ConnectorCrew.com: How to get an MCP connector approved: ChatGPT and Microsoft Copilot
+Build Your Own Connector: a ConnectorCrew.com podcast, episode 7
+
+ConnectorCrew.com: How to get an MCP connector approved: ChatGPT and Microsoft Copilot
+
+Welcome to Build Your Own Connector, a podcast from ConnectorCrew.com. This is episode seven: how to get an MCP connector approved: ChatGPT and Microsoft Copilot. A note before we start. This episode is read by a computer-generated voice, from a script written by our team. ConnectorCrew.com is a project of Secular Labs, and we are independent. We are not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory.
+
+
+ChatGPT: who submits, and how it is reviewed
+
+Welcome back. Today, two more directories: ChatGPT, and Microsoft Copilot. As before, this is what we read on the vendors' own pages in December twenty twenty-six. ChatGPT first. You submit, after identity or business verification. No fee is stated. There are automatic checks, and then a manual review, by people. You supply five positive test cases, three negative ones, and a video that shows the connector working.
+
+
+What a test case is
+
+What is a test case? A positive test case is a question that should call your tool, with what a right answer looks like. A negative test case is a question that should not call your tool. If you followed episode five, you already have them: your customer questions, and the questions that should not use your connector.
+
+
+ChatGPT rules that catch people out
+
+Some ChatGPT rules catch people out. The biggest: you may not sell digital services through a connector. That includes links to a checkout page, or a sign-up page. Physical goods are allowed. Next: no API keys or fixed tokens for sign-in. All three markings must be set on every tool. And the listing text should carry no pricing or discount wording, and no comparisons with other products.
+
+
+Proving the domain is yours
+
+ChatGPT also asks you to prove that the domain is yours. You place a small text file at a set address on your own domain. It must be reachable by anyone, and it must be plain text. Keep it in place after approval. It is one way a directory checks that the publisher really owns the service.
+
+
+Microsoft Copilot: two routes
+
+Now Microsoft Copilot. It works differently. Microsoft has no single public directory. There are two routes. Route one: inside one organisation. A company adds your connector to its own Copilot Studio. That needs no public review. Route two: a public listing, through certification. As we read it, that is in preview, with limited intake, and it needs a verified publisher with a Partner Center account. The review covers validation, then function and safety.
+
+
+What Copilot expects of the connector
+
+What does Copilot expect of the connector itself? Each call should finish in under thirty seconds. It should use the modern way of connecting, called Streamable HTTP. Every tool should carry markings, because Copilot treats an unmarked tool as destructive. And, as we said in episode four, public certification asks for at least one sign-in method.
+
+
+Free checks for this step
+
+The free checks for this step, at ConnectorCrew.com. The ChatGPT and Microsoft Copilot compatibility checks. The ChatGPT test-case builder, which lays out the five positive and three negative cases. The listing text check, and the selling-rules check. And the domain proof checker. As always, approval stays with OpenAI and Microsoft.
+
+
+What ConnectorCrew.com does
+
+Next time: how to deploy your connector, and keep it working. A last word on who we are. ConnectorCrew.com is a free toolbox for people building MCP connectors: tools to plan, check and list one. We also keep a public directory of more than forty-four thousand public MCP connectors, read from the official registry every week. You can look up any connector there, and see its readiness score, its tools and their markings, whether it needs sign-in, and whether its owner is verified. So you can check a connector before you trust it. We publish our research openly, with the data. And if you would rather have a connector built for you, we build and test it, and hand over the code. You can set it up on your own hosting, or ask us for help.
+
+
+Use our connector in your own assistant
+
+One more thing. You can use our own connector, directly inside the assistant you already use. It gives you the same free checks, without leaving the conversation. Ask your assistant to check a connector, to grade its tool descriptions, or to look up what a directory asks for. In Claude, add ConnectorCrew.com from the Claude directory, where it is published. And in other assistants and code editors that take a connector address, add ours. It is on our site. It has twelve tools, all read-only, and needs no sign-in. Two cautions. A pass in our tools shows you are ready on the items a script can test. It is not a certification, and approval stays with each directory. And we are independent: not affiliated with Anthropic, OpenAI or Microsoft. Thank you for listening. You will find everything at ConnectorCrew.com.
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.

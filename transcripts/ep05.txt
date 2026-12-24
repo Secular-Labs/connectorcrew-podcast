@@ -1,0 +1,58 @@
+ConnectorCrew.com: How to test an MCP connector: protocol and each assistant's rules
+Build Your Own Connector: a ConnectorCrew.com podcast, episode 5
+
+ConnectorCrew.com: How to test an MCP connector: protocol and each assistant's rules
+
+Welcome to Build Your Own Connector, a podcast from ConnectorCrew.com. This is episode five: how to test an MCP connector: the protocol, and each assistant's rules. A note before we start. This episode is read by a computer-generated voice, from a script written by our team. ConnectorCrew.com is a project of Secular Labs, and we are independent. We are not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory.
+
+
+Four layers of testing
+
+Welcome back. Your connector is built. Before anyone else sees it, test it. Think of four layers. One: the protocol. Does it speak MCP correctly? Two: vendor rules. Does it meet what Claude, ChatGPT and Microsoft Copilot publish? Three: behaviour. Speed, errors, and reply size. Four: real questions. Does the assistant call the right tool? Scripts can do the first three. The fourth needs a person.
+
+
+Layer 1: the protocol
+
+Layer one, the protocol. First of all: does your connector answer at all, from a public network, and not only from your own computer? In our study, one in ten registry servers did not answer a single visit. Then, when an assistant connects, there is a first exchange, called the handshake, where both sides agree which version of MCP to use. Then the connector says what it offers. Then the tool list comes back. And when something goes wrong, the error uses the agreed format. If this layer fails, nothing above it will work, in any assistant. So test it first.
+
+
+Layer 2: each vendor's rules
+
+Layer two, each vendor's rules. You have one connector, but three sets of rules. Claude looks for titles, markings, name length, and separate tools for reading and writing. ChatGPT looks for all three markings set, no API key sign-in, and a small proof file on your domain. Microsoft Copilot looks for the modern way of connecting, markings on every tool, and each call finishing in under thirty seconds. You can run them one at a time, or all together in one table.
+
+
+A worked example: fail, fix, pass
+
+Here is how it goes in practice. This is an illustration, not a real customer's result. You run the check. It reports: tool check stock has no read-only marking. That fails for all three vendors. The fix is a few lines. Add the markings to the tool. Read-only: true. Destructive: false. Open-world: false. Run the check again. Now the tool passes the per-tool rules of all three. Fail, fix, pass. That small loop, repeated, is most of testing.
+
+
+Layer 3: speed, errors, size
+
+Layer three, behaviour. Speed: how long does it take to connect, and list the tools? Watch for a slow first call after a quiet period. Errors: send a wrong input on purpose, and read the reply. Is it clear? And size: long replies cost the assistant time and room. One caution. Only test tools marked read-only this way. Never fire test calls at a tool that changes something.
+
+
+Layer 4: real questions
+
+Layer four, real questions. Add the connector to your own Claude or ChatGPT account. Ask about ten customer questions, starting with the ones in your plan. Then ask a few that should not use your connector at all. Note which tool was called, and whether the answer was right. If the wrong tool is called, the fix is usually in the description. Keep your notes. ChatGPT's review asks for five positive and three negative test cases, so this work is not wasted.
+
+
+From our research: an open readiness score
+
+One way to sum up all this testing is a score. We built an open one, and published how it works. Twenty-three items that a read-only script can test, each tied to a published rule, adding up to one hundred points. We scored about forty-four thousand public connectors. The middle connector scores seventy-five. Thirty percent score ninety or more. And where are points lost? Mostly on tool descriptions, and on the destructive marking. Both are things you fixed in episode three. One caution. The score shows readiness on items a script can see. It is not a measure of quality or safety, and it is not approval by any directory.
+
+
+Free checks for this step
+
+The free checks for this step, at ConnectorCrew.com. The protocol check. The compatibility checks for Claude, ChatGPT and Microsoft Copilot, and the works-where table, which runs all three at once. The speed check, and the error quality check. And the before-and-after comparison, to set your old version against your new one. You give your connector's public address. The checks list your tools, and call none without your say.
+
+
+What ConnectorCrew.com does
+
+Next time: how to get approved in the Claude directory. A last word on who we are. ConnectorCrew.com is a free toolbox for people building MCP connectors: tools to plan, check and list one. We also keep a public directory of more than forty-four thousand public MCP connectors, read from the official registry every week. You can look up any connector there, and see its readiness score, its tools and their markings, whether it needs sign-in, and whether its owner is verified. So you can check a connector before you trust it. We publish our research openly, with the data. And if you would rather have a connector built for you, we build and test it, and hand over the code. You can set it up on your own hosting, or ask us for help.
+
+
+Use our connector in your own assistant
+
+One more thing. You can use our own connector, directly inside the assistant you already use. It gives you the same free checks, without leaving the conversation. Ask your assistant to check a connector, to grade its tool descriptions, or to look up what a directory asks for. In Claude, add ConnectorCrew.com from the Claude directory, where it is published. And in other assistants and code editors that take a connector address, add ours. It is on our site. It has twelve tools, all read-only, and needs no sign-in. Two cautions. A pass in our tools shows you are ready on the items a script can test. It is not a certification, and approval stays with each directory. And we are independent: not affiliated with Anthropic, OpenAI or Microsoft. Thank you for listening. You will find everything at ConnectorCrew.com.
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.

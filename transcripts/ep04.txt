@@ -1,0 +1,58 @@
+ConnectorCrew.com: How to test an MCP connector: sign-in and security
+Build Your Own Connector: a ConnectorCrew.com podcast, episode 4
+
+ConnectorCrew.com: How to test an MCP connector: sign-in and security
+
+Welcome to Build Your Own Connector, a podcast from ConnectorCrew.com. This is episode four: how to test an MCP connector: sign-in and security. A note before we start. This episode is read by a computer-generated voice, from a script written by our team. ConnectorCrew.com is a project of Secular Labs, and we are independent. We are not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory.
+
+
+Does your connector need sign-in?
+
+Welcome back. Today: sign-in and security. First question. Does your connector need sign-in at all? Often it does not. If it gives public information, opening hours, public prices, published guides, then nobody needs to sign in. Claude and ChatGPT both accept a connector with no sign-in for public information. You need sign-in when the answer is personal, such as one customer's orders, or when a tool acts on someone's behalf.
+
+
+OAuth in plain words
+
+When sign-in is needed, the directories expect a method called OAuth. Here it is in plain words. One: the assistant sends the person to your own sign-in page. Two: they sign in with you, and agree to what the connector may do. Three: your system gives the assistant a token. A token is a temporary pass. The good part is this. The assistant never sees the password. And the pass can be limited, and withdrawn.
+
+
+What each vendor accepts
+
+The three vendors differ here, so listen closely. This is what we read on their pages in December twenty twenty-six. Claude: no sign-in, or OAuth two point zero if users sign in. ChatGPT: no sign-in, or OAuth. It does not accept API keys or fixed tokens. Microsoft Copilot is different. For public certification, it asks for at least one approved sign-in method: OAuth two point zero, which it prefers, or an API key, or Basic. So a connector with no sign-in is fine for Claude and ChatGPT, but is not ready for Microsoft's public certification. It can still be added privately, inside one organisation. Rules change, so check before you submit.
+
+
+Security basics anyone can check
+
+Now the security basics. Four things. A secure address, one that starts with HTTPS, with a valid certificate. And tell every client to always use the secure address. That is called enforcing HTTPS, and it is one line of server configuration. Rate limits: a cap on how often one caller may ask, so nobody can flood you. Least access: the connector can reach only what its tools need, and nothing more. And check every input before you use it. The assistant passes on what a person typed. Treat it like any text from the internet.
+
+
+From our research: sign-in and HTTPS
+
+How do real connectors do on this? In December twenty twenty-six, we read every public connector in the registry once: about forty-four thousand. Four in ten ask for sign-in before they show their tools. Of those, ninety percent publish their sign-in details the standard way, so an assistant can find them. Encryption is nearly universal: ninety-nine percent had a certificate valid for weeks ahead. But only fifty-seven percent enforce HTTPS. That is the gap, and it is one line to fix. In a separate sample of two hundred and thirty-four servers that ask for sign-in, eighty-four percent published everything that Claude's documentation lists. A caution. We read only what any client sees on first contact. We did not sign in, and we did not test for weaknesses.
+
+
+Keys and secrets
+
+A word on keys and secrets. Never put a key or a password in a tool description, or in a reply. Never put one in code you publish. Never send one by email, or type one into a form. Keep keys on your own server. And if one leaks, replace it at once.
+
+
+Personal data
+
+If your connector touches personal data, three habits. Return only what answers the question. Say in your privacy policy what the connector collects, how it is used, how long it is kept, and whom to contact. The Claude directory asks for a privacy policy that covers these points. And keep your logs short, and free of personal details.
+
+
+Free checks for this step
+
+The free checks for this step, at ConnectorCrew.com. One: the sign-in readiness check. It looks at whether your OAuth set-up can be found and is complete, and tells you which vendors accept your sign-in method. Two: the security basics check. Certificate, open access, headers, and whether rate limiting answers. Three: the privacy policy gap check. One caution. These test what a script can see from outside. They are not a security audit.
+
+
+What ConnectorCrew.com does
+
+Next time, more testing: the protocol, and each assistant's rules. A last word on who we are. ConnectorCrew.com is a free toolbox for people building MCP connectors: tools to plan, check and list one. We also keep a public directory of more than forty-four thousand public MCP connectors, read from the official registry every week. You can look up any connector there, and see its readiness score, its tools and their markings, whether it needs sign-in, and whether its owner is verified. So you can check a connector before you trust it. We publish our research openly, with the data. And if you would rather have a connector built for you, we build and test it, and hand over the code. You can set it up on your own hosting, or ask us for help.
+
+
+Use our connector in your own assistant
+
+One more thing. You can use our own connector, directly inside the assistant you already use. It gives you the same free checks, without leaving the conversation. Ask your assistant to check a connector, to grade its tool descriptions, or to look up what a directory asks for. In Claude, add ConnectorCrew.com from the Claude directory, where it is published. And in other assistants and code editors that take a connector address, add ours. It is on our site. It has twelve tools, all read-only, and needs no sign-in. Two cautions. A pass in our tools shows you are ready on the items a script can test. It is not a certification, and approval stays with each directory. And we are independent: not affiliated with Anthropic, OpenAI or Microsoft. Thank you for listening. You will find everything at ConnectorCrew.com.
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.

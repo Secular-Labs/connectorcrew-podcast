@@ -1,0 +1,351 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:podcast="https://podcastindex.org/namespace/1.0"><channel>
+<title>Build Your Own Connector: a ConnectorCrew.com podcast</title><link>https://connectorcrew.com/research</link><atom:link href="https://secular-labs.github.io/connectorcrew-podcast/feed-amazon.xml" rel="self" type="application/rss+xml"/><language>en</language>
+<description>A ten-part beginner&#x27;s guide to MCP connectors, the small services that let AI assistants such as Claude, ChatGPT and Microsoft Copilot use a business&#x27;s own information. Listen in order: each episode covers one step, from the first idea to a listed, working connector, and ends with a free check you can run yourself. More at https://connectorcrew.com/research
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.</description><itunes:summary>A ten-part beginner&#x27;s guide to MCP connectors, the small services that let AI assistants such as Claude, ChatGPT and Microsoft Copilot use a business&#x27;s own information. Listen in order: each episode covers one step, from the first idea to a listed, working connector, and ends with a free check you can run yourself. More at https://connectorcrew.com/research
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.</itunes:summary><itunes:author>ConnectorCrew.com</itunes:author>
+<itunes:owner><itunes:name>ConnectorCrew.com (Secular Labs)</itunes:name><itunes:email>connectorcrew@secularlabs.co</itunes:email></itunes:owner>
+<copyright>© 2026 Secular Labs</copyright><itunes:image href="https://secular-labs.github.io/connectorcrew-podcast/cover.jpg"/><image><url>https://secular-labs.github.io/connectorcrew-podcast/cover.jpg</url><title>Build Your Own Connector: a ConnectorCrew.com podcast</title><link>https://connectorcrew.com/research</link></image>
+<itunes:category text="Technology"/><itunes:category text="Education"><itunes:category text="How To"/></itunes:category><itunes:explicit>false</itunes:explicit><itunes:type>serial</itunes:type><itunes:keywords>MCP, Model Context Protocol, MCP server, MCP connector, Claude connectors, ChatGPT apps, Microsoft Copilot, AI assistants, build an MCP server, connector directory, OAuth, ConnectorCrew</itunes:keywords>
+<item><title>ConnectorCrew.com: What is an MCP connector?</title><description>Episode 1 of 10. What an MCP connector is, what MCP stands for, and how Claude, ChatGPT and Microsoft Copilot use one to answer from a business&#x27;s own data. For anyone who has heard of MCP or connectors and wants a plain explanation before going further.
+
+Listen to learn:
+- What a connector does, with a real example from December 2026
+- MCP, the Model Context Protocol: an open standard, first published by Anthropic in November 2024
+- Connector, MCP server, app: three names for the same kind of thing
+- Tools: the named jobs a connector offers, and why their descriptions matter
+- Three sources a connector can answer from: website content, documents, an API
+- The Claude directory, the ChatGPT apps directory and Microsoft Copilot: each has its own rules and its own review
+- From our research: nine in ten listed servers answered one visit
+- One free step: see what a connector for your website could offer
+- What the rest of the series covers
+
+Written guide: https://connectorcrew.com/research-mcp-registry-count
+
+Build Your Own Connector is a ten-part series from ConnectorCrew.com on MCP connectors for Claude, ChatGPT and Microsoft Copilot.
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.</description><itunes:summary>Episode 1 of 10. What an MCP connector is, what MCP stands for, and how Claude, ChatGPT and Microsoft Copilot use one to answer from a business&#x27;s own data. For anyone who has heard of MCP or connectors and wants a plain explanation before going further.
+
+Listen to learn:
+- What a connector does, with a real example from December 2026
+- MCP, the Model Context Protocol: an open standard, first published by Anthropic in November 2024
+- Connector, MCP server, app: three names for the same kind of thing
+- Tools: the named jobs a connector offers, and why their descriptions matter
+- Three sources a connector can answer from: website content, documents, an API
+- The Claude directory, the ChatGPT apps directory and Microsoft Copilot: each has its own rules and its own review
+- From our research: nine in ten listed servers answered one visit
+- One free step: see what a connector for your website could offer
+- What the rest of the series covers
+
+Written guide: https://connectorcrew.com/research-mcp-registry-count
+
+Build Your Own Connector is a ten-part series from ConnectorCrew.com on MCP connectors for Claude, ChatGPT and Microsoft Copilot.
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.</itunes:summary>
+<enclosure url="https://secular-labs.github.io/connectorcrew-podcast/audio/ep01.m4a" length="1921943" type="audio/x-m4a"/><guid isPermaLink="false">connectorcrew-podcast-s1-e01-amazon</guid>
+<pubDate>Thu, 24 Dec 2026 12:01:00 +0000</pubDate><itunes:duration>463</itunes:duration><itunes:episode>1</itunes:episode><itunes:season>1</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://connectorcrew.com/research-mcp-registry-count</link></item><item><title>ConnectorCrew.com: How to plan an MCP connector</title><description>Episode 2 of 10. How to decide whether you need a connector, and how to plan one from the three questions your customers ask most. For business owners and product leads deciding whether a connector is worth building.
+
+Listen to learn:
+- A simple test: do people ask an assistant questions that only your own data can answer?
+- Start from the three questions customers ask most, not from your database
+- Content connector, API connector, or both
+- Look things up first; add actions later
+- You are the publisher: your own domain, a privacy policy and a support contact
+- Check who is already listed in your category
+- Free step: the connector readiness check and the listing prerequisites check
+
+Written guide: https://connectorcrew.com/research-guide-plan-and-build
+
+Build Your Own Connector is a ten-part series from ConnectorCrew.com on MCP connectors for Claude, ChatGPT and Microsoft Copilot.
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.</description><itunes:summary>Episode 2 of 10. How to decide whether you need a connector, and how to plan one from the three questions your customers ask most. For business owners and product leads deciding whether a connector is worth building.
+
+Listen to learn:
+- A simple test: do people ask an assistant questions that only your own data can answer?
+- Start from the three questions customers ask most, not from your database
+- Content connector, API connector, or both
+- Look things up first; add actions later
+- You are the publisher: your own domain, a privacy policy and a support contact
+- Check who is already listed in your category
+- Free step: the connector readiness check and the listing prerequisites check
+
+Written guide: https://connectorcrew.com/research-guide-plan-and-build
+
+Build Your Own Connector is a ten-part series from ConnectorCrew.com on MCP connectors for Claude, ChatGPT and Microsoft Copilot.
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.</itunes:summary>
+<enclosure url="https://secular-labs.github.io/connectorcrew-podcast/audio/ep02.m4a" length="1378771" type="audio/x-m4a"/><guid isPermaLink="false">connectorcrew-podcast-s1-e02-amazon</guid>
+<pubDate>Thu, 24 Dec 2026 12:02:00 +0000</pubDate><itunes:duration>332</itunes:duration><itunes:episode>2</itunes:episode><itunes:season>1</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://connectorcrew.com/research-guide-plan-and-build</link></item><item><title>ConnectorCrew.com: How to build an MCP connector: tools, names and markings</title><description>Episode 3 of 10. How to write the tool names, descriptions and safety markings that decide whether an assistant ever calls your connector. For developers and technical writers who define a connector&#x27;s tools.
+
+Listen to learn:
+- One tool, one job; keep reading and writing in separate tools
+- Names: short, plain, 64 characters or fewer for Claude
+- Descriptions: what it does, when to use it, what each input means
+- Markings: read-only, destructive, open-world, and how the three vendors differ
+- From our research: 63.7% of open servers mark every tool, 29.3% mark none
+- No promotion and no instructions to the assistant in a description
+- Clear errors and short replies
+- Free step: the tool definition check and the tool description grader
+
+Written guide: https://connectorcrew.com/research-guide-plan-and-build
+
+Build Your Own Connector is a ten-part series from ConnectorCrew.com on MCP connectors for Claude, ChatGPT and Microsoft Copilot.
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.</description><itunes:summary>Episode 3 of 10. How to write the tool names, descriptions and safety markings that decide whether an assistant ever calls your connector. For developers and technical writers who define a connector&#x27;s tools.
+
+Listen to learn:
+- One tool, one job; keep reading and writing in separate tools
+- Names: short, plain, 64 characters or fewer for Claude
+- Descriptions: what it does, when to use it, what each input means
+- Markings: read-only, destructive, open-world, and how the three vendors differ
+- From our research: 63.7% of open servers mark every tool, 29.3% mark none
+- No promotion and no instructions to the assistant in a description
+- Clear errors and short replies
+- Free step: the tool definition check and the tool description grader
+
+Written guide: https://connectorcrew.com/research-guide-plan-and-build
+
+Build Your Own Connector is a ten-part series from ConnectorCrew.com on MCP connectors for Claude, ChatGPT and Microsoft Copilot.
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.</itunes:summary>
+<enclosure url="https://secular-labs.github.io/connectorcrew-podcast/audio/ep03.m4a" length="1531174" type="audio/x-m4a"/><guid isPermaLink="false">connectorcrew-podcast-s1-e03-amazon</guid>
+<pubDate>Thu, 24 Dec 2026 12:03:00 +0000</pubDate><itunes:duration>369</itunes:duration><itunes:episode>3</itunes:episode><itunes:season>1</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://connectorcrew.com/research-guide-plan-and-build</link></item><item><title>ConnectorCrew.com: How to test an MCP connector: sign-in and security</title><description>Episode 4 of 10. When a connector needs sign-in, what OAuth is in plain words, which sign-in methods each assistant accepts, and the security basics to check. For developers and the person responsible for security and privacy.
+
+Listen to learn:
+- Public information needs no sign-in on Claude and ChatGPT
+- When sign-in is needed: personal data and actions
+- OAuth in plain words
+- What each vendor accepts (read 20 December 2026): ChatGPT takes no API keys or fixed tokens; Microsoft&#x27;s public certification needs at least one sign-in method
+- Security basics: https, a valid certificate, rate limits, least access
+- From our research: 90.4% publish sign-in the standard way; only 56.5% enforce HTTPS
+- Never put keys or secrets in descriptions, replies or code you publish
+- Free step: the sign-in readiness check and the security basics check
+
+Written guide: https://connectorcrew.com/research-guide-test
+
+Build Your Own Connector is a ten-part series from ConnectorCrew.com on MCP connectors for Claude, ChatGPT and Microsoft Copilot.
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.</description><itunes:summary>Episode 4 of 10. When a connector needs sign-in, what OAuth is in plain words, which sign-in methods each assistant accepts, and the security basics to check. For developers and the person responsible for security and privacy.
+
+Listen to learn:
+- Public information needs no sign-in on Claude and ChatGPT
+- When sign-in is needed: personal data and actions
+- OAuth in plain words
+- What each vendor accepts (read 20 December 2026): ChatGPT takes no API keys or fixed tokens; Microsoft&#x27;s public certification needs at least one sign-in method
+- Security basics: https, a valid certificate, rate limits, least access
+- From our research: 90.4% publish sign-in the standard way; only 56.5% enforce HTTPS
+- Never put keys or secrets in descriptions, replies or code you publish
+- Free step: the sign-in readiness check and the security basics check
+
+Written guide: https://connectorcrew.com/research-guide-test
+
+Build Your Own Connector is a ten-part series from ConnectorCrew.com on MCP connectors for Claude, ChatGPT and Microsoft Copilot.
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.</itunes:summary>
+<enclosure url="https://secular-labs.github.io/connectorcrew-podcast/audio/ep04.m4a" length="1530927" type="audio/x-m4a"/><guid isPermaLink="false">connectorcrew-podcast-s1-e04-amazon</guid>
+<pubDate>Thu, 24 Dec 2026 12:04:00 +0000</pubDate><itunes:duration>370</itunes:duration><itunes:episode>4</itunes:episode><itunes:season>1</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://connectorcrew.com/research-guide-test</link></item><item><title>ConnectorCrew.com: How to test an MCP connector: protocol and each assistant&#x27;s rules</title><description>Episode 5 of 10. A four-layer routine for testing a connector: the MCP protocol, each assistant&#x27;s rules, speed and errors, then real questions. For developers and testers with a connector at a public address.
+
+Listen to learn:
+- Four layers of testing: protocol, vendor rules, behaviour, real questions
+- The protocol check: handshake, version, capabilities, error format
+- One run, three vendors: the works-where table
+- Speed: Microsoft Copilot expects each call to finish in under 30 seconds
+- A worked example: a tool with no markings fails, is fixed, and passes
+- Try real questions in Claude and ChatGPT, including ones that should not call your tool
+- From our research: an open readiness score; the median connector scores 75 out of 100
+- Free step: the compatibility checks and the before-and-after comparison
+
+Written guide: https://connectorcrew.com/research-guide-test
+
+Build Your Own Connector is a ten-part series from ConnectorCrew.com on MCP connectors for Claude, ChatGPT and Microsoft Copilot.
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.</description><itunes:summary>Episode 5 of 10. A four-layer routine for testing a connector: the MCP protocol, each assistant&#x27;s rules, speed and errors, then real questions. For developers and testers with a connector at a public address.
+
+Listen to learn:
+- Four layers of testing: protocol, vendor rules, behaviour, real questions
+- The protocol check: handshake, version, capabilities, error format
+- One run, three vendors: the works-where table
+- Speed: Microsoft Copilot expects each call to finish in under 30 seconds
+- A worked example: a tool with no markings fails, is fixed, and passes
+- Try real questions in Claude and ChatGPT, including ones that should not call your tool
+- From our research: an open readiness score; the median connector scores 75 out of 100
+- Free step: the compatibility checks and the before-and-after comparison
+
+Written guide: https://connectorcrew.com/research-guide-test
+
+Build Your Own Connector is a ten-part series from ConnectorCrew.com on MCP connectors for Claude, ChatGPT and Microsoft Copilot.
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.</itunes:summary>
+<enclosure url="https://secular-labs.github.io/connectorcrew-podcast/audio/ep05.m4a" length="1499780" type="audio/x-m4a"/><guid isPermaLink="false">connectorcrew-podcast-s1-e05-amazon</guid>
+<pubDate>Thu, 24 Dec 2026 12:05:00 +0000</pubDate><itunes:duration>361</itunes:duration><itunes:episode>5</itunes:episode><itunes:season>1</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://connectorcrew.com/research-guide-test</link></item><item><title>ConnectorCrew.com: How to get an MCP connector approved: Claude</title><description>Episode 6 of 10. How a connector gets into the Claude directory: who submits, what the automatic scan looks at, and what to prepare, with our own listing as the example. For teams ready to submit a connector to the Claude directory.
+
+Listen to learn:
+- Who submits: you, from a paid Claude plan; on Team and Enterprise, an Owner
+- No fee stated
+- An automatic scan, then a Community listing; Verified is Anthropic&#x27;s decision
+- What the checklist asks of every tool: a title and a read-only or destructive marking
+- What to prepare: description, example prompts, privacy policy, support contact, an icon
+- Our own listing: published 20 December 2026, after proving the domain
+- Free step: the Claude compatibility check and the submission pack builder
+
+Written guide: https://connectorcrew.com/research-guide-get-approved
+
+Build Your Own Connector is a ten-part series from ConnectorCrew.com on MCP connectors for Claude, ChatGPT and Microsoft Copilot.
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.</description><itunes:summary>Episode 6 of 10. How a connector gets into the Claude directory: who submits, what the automatic scan looks at, and what to prepare, with our own listing as the example. For teams ready to submit a connector to the Claude directory.
+
+Listen to learn:
+- Who submits: you, from a paid Claude plan; on Team and Enterprise, an Owner
+- No fee stated
+- An automatic scan, then a Community listing; Verified is Anthropic&#x27;s decision
+- What the checklist asks of every tool: a title and a read-only or destructive marking
+- What to prepare: description, example prompts, privacy policy, support contact, an icon
+- Our own listing: published 20 December 2026, after proving the domain
+- Free step: the Claude compatibility check and the submission pack builder
+
+Written guide: https://connectorcrew.com/research-guide-get-approved
+
+Build Your Own Connector is a ten-part series from ConnectorCrew.com on MCP connectors for Claude, ChatGPT and Microsoft Copilot.
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.</itunes:summary>
+<enclosure url="https://secular-labs.github.io/connectorcrew-podcast/audio/ep06.m4a" length="1192868" type="audio/x-m4a"/><guid isPermaLink="false">connectorcrew-podcast-s1-e06-amazon</guid>
+<pubDate>Thu, 24 Dec 2026 12:06:00 +0000</pubDate><itunes:duration>288</itunes:duration><itunes:episode>6</itunes:episode><itunes:season>1</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://connectorcrew.com/research-guide-get-approved</link></item><item><title>ConnectorCrew.com: How to get an MCP connector approved: ChatGPT and Microsoft Copilot</title><description>Episode 7 of 10. How ChatGPT and Microsoft Copilot review a connector: verification, test cases, the rule against selling digital services, and Microsoft&#x27;s two routes. For teams preparing a ChatGPT or Microsoft Copilot submission.
+
+Listen to learn:
+- ChatGPT: you submit after identity or business verification; no fee stated
+- ChatGPT review: automatic checks and manual review, 5 positive and 3 negative test cases, and a video
+- ChatGPT rules that catch people out: no selling digital services, no checkout or sign-up links, no API keys
+- Proving your domain with a small file
+- Microsoft Copilot: no single public directory
+- Copilot Studio inside one organisation needs no review; the public listing is in preview and needs a verified publisher
+- Free step: the ChatGPT and Copilot compatibility checks, the test-case builder and the listing text check
+
+Written guide: https://connectorcrew.com/research-guide-get-approved
+
+Build Your Own Connector is a ten-part series from ConnectorCrew.com on MCP connectors for Claude, ChatGPT and Microsoft Copilot.
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.</description><itunes:summary>Episode 7 of 10. How ChatGPT and Microsoft Copilot review a connector: verification, test cases, the rule against selling digital services, and Microsoft&#x27;s two routes. For teams preparing a ChatGPT or Microsoft Copilot submission.
+
+Listen to learn:
+- ChatGPT: you submit after identity or business verification; no fee stated
+- ChatGPT review: automatic checks and manual review, 5 positive and 3 negative test cases, and a video
+- ChatGPT rules that catch people out: no selling digital services, no checkout or sign-up links, no API keys
+- Proving your domain with a small file
+- Microsoft Copilot: no single public directory
+- Copilot Studio inside one organisation needs no review; the public listing is in preview and needs a verified publisher
+- Free step: the ChatGPT and Copilot compatibility checks, the test-case builder and the listing text check
+
+Written guide: https://connectorcrew.com/research-guide-get-approved
+
+Build Your Own Connector is a ten-part series from ConnectorCrew.com on MCP connectors for Claude, ChatGPT and Microsoft Copilot.
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.</itunes:summary>
+<enclosure url="https://secular-labs.github.io/connectorcrew-podcast/audio/ep07.m4a" length="1190632" type="audio/x-m4a"/><guid isPermaLink="false">connectorcrew-podcast-s1-e07-amazon</guid>
+<pubDate>Thu, 24 Dec 2026 12:07:00 +0000</pubDate><itunes:duration>287</itunes:duration><itunes:episode>7</itunes:episode><itunes:season>1</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://connectorcrew.com/research-guide-get-approved</link></item><item><title>ConnectorCrew.com: How to deploy and keep an MCP connector working</title><description>Episode 8 of 10. How to go live on your own domain, publish to the official MCP Registry, get found, and keep a connector working after it is listed. For teams whose connector is built and approved, and who now have to run it.
+
+Listen to learn:
+- Going live: your own domain, a certificate that renews itself, HTTPS enforced
+- Getting found: a clear title, a website and a source link
+- From our research: old registry records answer less often; 373 connectors had a certificate about to expire
+- The official MCP Registry: a public list, still in preview, with no review before listing
+- Other directories read the registry; some have paused or closed submissions
+- Monitoring: a connector can break without anyone telling you
+- Changing a live connector: keep tool names and inputs stable; edits may be reviewed again
+- Tell your customers: an &quot;add our connector&quot; page on your own site
+- A recap of the eight steps
+- Free step: daily monitoring of up to three connectors with a free account
+
+Written guide: https://connectorcrew.com/research-guide-after-the-listing
+
+Build Your Own Connector is a ten-part series from ConnectorCrew.com on MCP connectors for Claude, ChatGPT and Microsoft Copilot.
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.</description><itunes:summary>Episode 8 of 10. How to go live on your own domain, publish to the official MCP Registry, get found, and keep a connector working after it is listed. For teams whose connector is built and approved, and who now have to run it.
+
+Listen to learn:
+- Going live: your own domain, a certificate that renews itself, HTTPS enforced
+- Getting found: a clear title, a website and a source link
+- From our research: old registry records answer less often; 373 connectors had a certificate about to expire
+- The official MCP Registry: a public list, still in preview, with no review before listing
+- Other directories read the registry; some have paused or closed submissions
+- Monitoring: a connector can break without anyone telling you
+- Changing a live connector: keep tool names and inputs stable; edits may be reviewed again
+- Tell your customers: an &quot;add our connector&quot; page on your own site
+- A recap of the eight steps
+- Free step: daily monitoring of up to three connectors with a free account
+
+Written guide: https://connectorcrew.com/research-guide-after-the-listing
+
+Build Your Own Connector is a ten-part series from ConnectorCrew.com on MCP connectors for Claude, ChatGPT and Microsoft Copilot.
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.</itunes:summary>
+<enclosure url="https://secular-labs.github.io/connectorcrew-podcast/audio/ep08.m4a" length="1601863" type="audio/x-m4a"/><guid isPermaLink="false">connectorcrew-podcast-s1-e08-amazon</guid>
+<pubDate>Thu, 24 Dec 2026 12:08:00 +0000</pubDate><itunes:duration>386</itunes:duration><itunes:episode>8</itunes:episode><itunes:season>1</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://connectorcrew.com/research-guide-after-the-listing</link></item><item><title>ConnectorCrew.com: What we learned from 44,000 connectors</title><description>Episode 9 of 10. The main findings of our open studies of more than 44,000 public MCP connectors, one number at a time, and what each means for a builder. For builders, directory owners and anyone who wants the evidence without reading the papers.
+
+Listen to learn:
+- How we study connectors: read-only, totals only, data and scripts published
+- Nine in ten listed servers answered one visit
+- The median readiness score is 75 out of 100; 30.1% score 90 or more
+- Markings are all or nothing: 63.7% of open servers mark every tool, 29.3% mark none
+- Encryption is nearly universal, but only 56.5% enforce HTTPS
+- Sign-in is mostly published the standard way: 90.4%
+- Good listings get found: titles, links and exact-name search
+- Six things to do, and what the studies do not show
+
+Written guide: https://connectorcrew.com/research
+
+Build Your Own Connector is a ten-part series from ConnectorCrew.com on MCP connectors for Claude, ChatGPT and Microsoft Copilot.
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.</description><itunes:summary>Episode 9 of 10. The main findings of our open studies of more than 44,000 public MCP connectors, one number at a time, and what each means for a builder. For builders, directory owners and anyone who wants the evidence without reading the papers.
+
+Listen to learn:
+- How we study connectors: read-only, totals only, data and scripts published
+- Nine in ten listed servers answered one visit
+- The median readiness score is 75 out of 100; 30.1% score 90 or more
+- Markings are all or nothing: 63.7% of open servers mark every tool, 29.3% mark none
+- Encryption is nearly universal, but only 56.5% enforce HTTPS
+- Sign-in is mostly published the standard way: 90.4%
+- Good listings get found: titles, links and exact-name search
+- Six things to do, and what the studies do not show
+
+Written guide: https://connectorcrew.com/research
+
+Build Your Own Connector is a ten-part series from ConnectorCrew.com on MCP connectors for Claude, ChatGPT and Microsoft Copilot.
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.</itunes:summary>
+<enclosure url="https://secular-labs.github.io/connectorcrew-podcast/audio/ep09.m4a" length="1550400" type="audio/x-m4a"/><guid isPermaLink="false">connectorcrew-podcast-s1-e09-amazon</guid>
+<pubDate>Thu, 24 Dec 2026 12:09:00 +0000</pubDate><itunes:duration>374</itunes:duration><itunes:episode>9</itunes:episode><itunes:season>1</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://connectorcrew.com/research</link></item><item><title>ConnectorCrew.com: Who we are and how we can help</title><description>Episode 10 of 10. Who is behind ConnectorCrew.com, what is free, and what help is available to build, test and prepare a connector for the directories. For anyone who would like help, or wants to know who made this series.
+
+Listen to learn:
+- Who we are: a project of Secular Labs, independent of every vendor and directory
+- What is free: the tools, the directory, the research and our own connector
+- What we can do for you: build, review, test, help with set-up, and prepare directory listings
+- Help with listings: we prepare with you; you submit from your own accounts
+- How it works: you tell us what you need, we reply in writing, nothing starts without your approval
+- What we do not do: certify, or promise approval
+- How to reach us
+
+Written guide: https://connectorcrew.com/about
+
+Build Your Own Connector is a ten-part series from ConnectorCrew.com on MCP connectors for Claude, ChatGPT and Microsoft Copilot.
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.</description><itunes:summary>Episode 10 of 10. Who is behind ConnectorCrew.com, what is free, and what help is available to build, test and prepare a connector for the directories. For anyone who would like help, or wants to know who made this series.
+
+Listen to learn:
+- Who we are: a project of Secular Labs, independent of every vendor and directory
+- What is free: the tools, the directory, the research and our own connector
+- What we can do for you: build, review, test, help with set-up, and prepare directory listings
+- Help with listings: we prepare with you; you submit from your own accounts
+- How it works: you tell us what you need, we reply in writing, nothing starts without your approval
+- What we do not do: certify, or promise approval
+- How to reach us
+
+Written guide: https://connectorcrew.com/about
+
+Build Your Own Connector is a ten-part series from ConnectorCrew.com on MCP connectors for Claude, ChatGPT and Microsoft Copilot.
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.</itunes:summary>
+<enclosure url="https://secular-labs.github.io/connectorcrew-podcast/audio/ep10.m4a" length="1159701" type="audio/x-m4a"/><guid isPermaLink="false">connectorcrew-podcast-s1-e10-amazon</guid>
+<pubDate>Thu, 24 Dec 2026 12:10:00 +0000</pubDate><itunes:duration>280</itunes:duration><itunes:episode>10</itunes:episode><itunes:season>1</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://connectorcrew.com/about</link></item>
+</channel></rss>
