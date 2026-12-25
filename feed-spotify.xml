@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:podcast="https://podcastindex.org/namespace/1.0"><channel>
 <title>Build Your Own Connector: a ConnectorCrew.com podcast</title><link>https://connectorcrew.com/research</link><atom:link href="https://secular-labs.github.io/connectorcrew-podcast/feed-spotify.xml" rel="self" type="application/rss+xml"/><language>en</language>
-<description>Ten short episodes on building your own MCP connector, so that Claude, ChatGPT and Microsoft Copilot can answer from your own website, documents or API. Plain language, no experience assumed: what a connector is, how to plan, build and test one, how to get it listed, and how to keep it working. Each episode names the free checks for that step. Season 2, Ready for Claude, adds ten episodes on one assistant: what Claude asks of a connector, sign-in, reaching your server, the listing, the review, and what to do after you are listed. More at https://connectorcrew.com/research
+<description>Ten short episodes on building your own MCP connector, so that Claude, ChatGPT and Microsoft Copilot can answer from your own website, documents or API. Plain language, no experience assumed: what a connector is, how to plan, build and test one, how to get it listed, and how to keep it working. Each episode names the free checks for that step. Season 2, Ready for Claude, adds ten episodes on one assistant: what Claude asks of a connector, sign-in, reaching your server, the listing, the review, and what to do after you are listed. Season 3, MCP in every assistant, is for people who use connectors: how to add and use one in Claude, ChatGPT, Gemini and Microsoft Copilot, and what the words mean. More at https://connectorcrew.com/research
 
-Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.</description><itunes:summary>Ten short episodes on building your own MCP connector, so that Claude, ChatGPT and Microsoft Copilot can answer from your own website, documents or API. Plain language, no experience assumed: what a connector is, how to plan, build and test one, how to get it listed, and how to keep it working. Each episode names the free checks for that step. Season 2, Ready for Claude, adds ten episodes on one assistant: what Claude asks of a connector, sign-in, reaching your server, the listing, the review, and what to do after you are listed. More at https://connectorcrew.com/research
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.</description><itunes:summary>Ten short episodes on building your own MCP connector, so that Claude, ChatGPT and Microsoft Copilot can answer from your own website, documents or API. Plain language, no experience assumed: what a connector is, how to plan, build and test one, how to get it listed, and how to keep it working. Each episode names the free checks for that step. Season 2, Ready for Claude, adds ten episodes on one assistant: what Claude asks of a connector, sign-in, reaching your server, the listing, the review, and what to do after you are listed. Season 3, MCP in every assistant, is for people who use connectors: how to add and use one in Claude, ChatGPT, Gemini and Microsoft Copilot, and what the words mean. More at https://connectorcrew.com/research
 
 Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.</itunes:summary><itunes:author>ConnectorCrew.com</itunes:author>
 <itunes:owner><itunes:name>ConnectorCrew.com (Secular Labs)</itunes:name><itunes:email>connectorcrew@secularlabs.co</itunes:email></itunes:owner>
@@ -829,5 +829,521 @@ Key points, slide by slide:
 
 Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.</itunes:summary>
 <enclosure url="https://secular-labs.github.io/connectorcrew-podcast/audio/ep20.m4a" length="1344733" type="audio/x-m4a"/><guid isPermaLink="false">connectorcrew-podcast-s2-e10-spotify</guid>
-<pubDate>Thu, 24 Dec 2026 15:10:00 +0000</pubDate><itunes:duration>324</itunes:duration><itunes:episode>10</itunes:episode><itunes:season>2</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://connectorcrew.com/directory</link></item>
+<pubDate>Thu, 24 Dec 2026 15:10:00 +0000</pubDate><itunes:duration>324</itunes:duration><itunes:episode>10</itunes:episode><itunes:season>2</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://connectorcrew.com/directory</link></item><item><title>ConnectorCrew.com: Claude MCP: how to add and use a connector in Claude</title><description>Claude MCP, for people who use Claude: what a connector is, how to add one from Claude&#x27;s Connectors directory or by its address, what the Verified, Community and Custom labels mean, how to switch a connector on in a conversation, and how to stay safe. With the current screens of Claude&#x27;s directory.
+
+Questions answered in this episode:
+- How do I add an MCP server to Claude?
+- What is Claude MCP?
+- How do I add a custom connector in Claude?
+- What is the Claude Connectors directory?
+- What is the difference between a Verified and a Community connector in Claude?
+
+Read more: https://connectorcrew.com/connector
+Free tools: https://connectorcrew.com
+All guides and studies: https://connectorcrew.com/research
+
+MCP in every assistant is season 3 of Build Your Own Connector, from ConnectorCrew.com: ten episodes for people who use MCP connectors in Claude, ChatGPT, Gemini and Microsoft Copilot. Next: season 3, episode 2, What is MCP? Server, client and connector in plain words.
+
+Key points, slide by slide:
+- What Claude MCP means for you: A connector links Claude to an app or service, so Claude can find things there and act for you. MCP is the standard underneath. You do not need to know it to use one. This season is for people who use connectors. Seasons 1 and 2 are for people who build them.
+- Two ways to add a connector: From the directory : the catalogue inside Claude By its address : for a connector that is not listed Both work the same way once connected. claude.ai/directory, 25 December 2026. Claude is a trademark of Anthropic.
+- From the directory, step by step: Open Connectors : in the desktop app, choose Customize, then Connectors Search for the service, and open its page Select Connect or Add If it asks, sign in to that service and approve the access It now appears in your list of connectors Anthropic says · claude.com/docs, read 25 December 2026.
+- Verified, Community and Custom: Verified : Anthropic has tested its tools. A checkmark. Community : screened automatically, not reviewed in depth Custom : you added it yourself; not reviewed Ours is a Community connector, as the screen shows. claude.ai/directory/connectorcrew-com, 25 December 2026. Claude is a trademark of Anthropic.
+- Switch it on in the conversation: Connected does not mean in use. You choose in each conversation whether Claude may use a connector. It works on the web, the desktop app and the phone Claude may ask you before it takes an action Anthropic says · claude.com/docs, read 25 December 2026.
+- Adding one by its address: Any plan can add a custom connector by its address Claude reaches it from Anthropic&#x27;s servers, so it must be on the public internet On a Team or Enterprise plan, an Owner adds it for the organisation, then each member connects their own account Anthropic warns that custom connectors are unverified services: review before you add one.
+- Staying safe: Only connect services from people you trust Read the access you are asked to approve A connector&#x27;s maker can change its tools at any time Turn it off, or disconnect it, when you no longer need it Anthropic says · claude.com/docs, read 25 December 2026.
+- Try it with a free, read-only connector: ConnectorCrew.com: 12 read-only tools, no sign-in. Ask it: What can the ConnectorCrew.com connector do? Check the connector at https://example.com/mcp Add it from the Claude directory; it needs no sign-in. A pass is not a certification. ConnectorCrew.com is not affiliated with Anthropic, OpenAI, Google or Microsoft.
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.</description><itunes:summary>Claude MCP, for people who use Claude: what a connector is, how to add one from Claude&#x27;s Connectors directory or by its address, what the Verified, Community and Custom labels mean, how to switch a connector on in a conversation, and how to stay safe. With the current screens of Claude&#x27;s directory.
+
+Questions answered in this episode:
+- How do I add an MCP server to Claude?
+- What is Claude MCP?
+- How do I add a custom connector in Claude?
+- What is the Claude Connectors directory?
+- What is the difference between a Verified and a Community connector in Claude?
+
+Read more: https://connectorcrew.com/connector
+Free tools: https://connectorcrew.com
+All guides and studies: https://connectorcrew.com/research
+
+MCP in every assistant is season 3 of Build Your Own Connector, from ConnectorCrew.com: ten episodes for people who use MCP connectors in Claude, ChatGPT, Gemini and Microsoft Copilot. Next: season 3, episode 2, What is MCP? Server, client and connector in plain words.
+
+Key points, slide by slide:
+- What Claude MCP means for you: A connector links Claude to an app or service, so Claude can find things there and act for you. MCP is the standard underneath. You do not need to know it to use one. This season is for people who use connectors. Seasons 1 and 2 are for people who build them.
+- Two ways to add a connector: From the directory : the catalogue inside Claude By its address : for a connector that is not listed Both work the same way once connected. claude.ai/directory, 25 December 2026. Claude is a trademark of Anthropic.
+- From the directory, step by step: Open Connectors : in the desktop app, choose Customize, then Connectors Search for the service, and open its page Select Connect or Add If it asks, sign in to that service and approve the access It now appears in your list of connectors Anthropic says · claude.com/docs, read 25 December 2026.
+- Verified, Community and Custom: Verified : Anthropic has tested its tools. A checkmark. Community : screened automatically, not reviewed in depth Custom : you added it yourself; not reviewed Ours is a Community connector, as the screen shows. claude.ai/directory/connectorcrew-com, 25 December 2026. Claude is a trademark of Anthropic.
+- Switch it on in the conversation: Connected does not mean in use. You choose in each conversation whether Claude may use a connector. It works on the web, the desktop app and the phone Claude may ask you before it takes an action Anthropic says · claude.com/docs, read 25 December 2026.
+- Adding one by its address: Any plan can add a custom connector by its address Claude reaches it from Anthropic&#x27;s servers, so it must be on the public internet On a Team or Enterprise plan, an Owner adds it for the organisation, then each member connects their own account Anthropic warns that custom connectors are unverified services: review before you add one.
+- Staying safe: Only connect services from people you trust Read the access you are asked to approve A connector&#x27;s maker can change its tools at any time Turn it off, or disconnect it, when you no longer need it Anthropic says · claude.com/docs, read 25 December 2026.
+- Try it with a free, read-only connector: ConnectorCrew.com: 12 read-only tools, no sign-in. Ask it: What can the ConnectorCrew.com connector do? Check the connector at https://example.com/mcp Add it from the Claude directory; it needs no sign-in. A pass is not a certification. ConnectorCrew.com is not affiliated with Anthropic, OpenAI, Google or Microsoft.
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.</itunes:summary>
+<enclosure url="https://secular-labs.github.io/connectorcrew-podcast/audio/ep21.m4a" length="1320527" type="audio/x-m4a"/><guid isPermaLink="false">connectorcrew-podcast-s3-e01-spotify</guid>
+<pubDate>Fri, 25 Dec 2026 05:01:00 +0000</pubDate><itunes:duration>319</itunes:duration><itunes:episode>1</itunes:episode><itunes:season>3</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://connectorcrew.com/connector</link></item><item><title>ConnectorCrew.com: What is MCP? Server, client and connector in plain words</title><description>What is MCP? A plain answer for people who use AI assistants: what the Model Context Protocol is and why it exists, what a host, a client and a server are, where the word connector fits, what a server can offer, the difference between remote and local, and what MCP is not.
+
+Questions answered in this episode:
+- What is MCP in AI?
+- What does MCP stand for?
+- What is an MCP server and how does it work?
+- What is the difference between an MCP server and an MCP client?
+- What is an MCP connector in AI?
+
+Read more: https://connectorcrew.com/research-mcp-registry-count
+Free tools: https://connectorcrew.com
+All guides and studies: https://connectorcrew.com/research
+
+MCP in every assistant is season 3 of Build Your Own Connector, from ConnectorCrew.com: ten episodes for people who use MCP connectors in Claude, ChatGPT, Gemini and Microsoft Copilot. Next: season 3, episode 3, ChatGPT MCP: how to add and use a connector in ChatGPT.
+
+Key points, slide by slide:
+- MCP in one sentence: MCP , the Model Context Protocol, is an agreed way for an AI assistant to talk to an outside service. An open standard, first published by Anthropic in November 2024. Anyone may build with it.
+- Why it exists: Before: every assistant needed its own add-on for every service. Now: a service builds one connector, and several assistants can use it. That is why the same connector can appear in Claude, ChatGPT and Gemini.
+- Three words people mix up: Host the assistant you use: Claude, ChatGPT, Gemini Client the part inside the assistant that speaks MCP. You rarely see it. Server the service&#x27;s side: it answers the assistant&#x27;s requests The MCP project&#x27;s own words · modelcontextprotocol.io.
+- Where &#x27;connector&#x27; fits: A connector is an MCP server that you have added to your assistant. Claude says connector ChatGPT says app or plugin Gemini says connected app
+- What a server offers: Tools : things it can do, such as find an order or check a calendar Resources : things it can show, such as a file or a report Prompts : ready-made requests Not every assistant supports all three. Tools are the common part.
+- Remote and local: Remote lives on the internet, at an address. You add it and it works on all your devices. Local runs on your own computer. Good for your own files; works only there. The connectors in an assistant&#x27;s directory are remote ones.
+- What MCP is not: It is not the AI model : it is the link between the model and a service It does not make an answer true : the answer is only as good as the service behind it It is not a guarantee of safety : you still choose whom to trust
+- From our research: do they answer?: More than 44,000 public connectors we read from the official registry About nine in ten listed servers answered our one visit We found · our open study, December 2026. One read-only visit each. Not peer reviewed.
+- Try it with a free, read-only connector: ConnectorCrew.com: 12 read-only tools, no sign-in. Ask it: What can this connector do? How many connectors are in the MCP registry for payments? Works in any assistant that takes a connector address: ConnectorCrew.com/mcp. A pass is not a certification. ConnectorCrew.com is not affiliated with Anthropic, OpenAI, Google or Microsoft.
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.</description><itunes:summary>What is MCP? A plain answer for people who use AI assistants: what the Model Context Protocol is and why it exists, what a host, a client and a server are, where the word connector fits, what a server can offer, the difference between remote and local, and what MCP is not.
+
+Questions answered in this episode:
+- What is MCP in AI?
+- What does MCP stand for?
+- What is an MCP server and how does it work?
+- What is the difference between an MCP server and an MCP client?
+- What is an MCP connector in AI?
+
+Read more: https://connectorcrew.com/research-mcp-registry-count
+Free tools: https://connectorcrew.com
+All guides and studies: https://connectorcrew.com/research
+
+MCP in every assistant is season 3 of Build Your Own Connector, from ConnectorCrew.com: ten episodes for people who use MCP connectors in Claude, ChatGPT, Gemini and Microsoft Copilot. Next: season 3, episode 3, ChatGPT MCP: how to add and use a connector in ChatGPT.
+
+Key points, slide by slide:
+- MCP in one sentence: MCP , the Model Context Protocol, is an agreed way for an AI assistant to talk to an outside service. An open standard, first published by Anthropic in November 2024. Anyone may build with it.
+- Why it exists: Before: every assistant needed its own add-on for every service. Now: a service builds one connector, and several assistants can use it. That is why the same connector can appear in Claude, ChatGPT and Gemini.
+- Three words people mix up: Host the assistant you use: Claude, ChatGPT, Gemini Client the part inside the assistant that speaks MCP. You rarely see it. Server the service&#x27;s side: it answers the assistant&#x27;s requests The MCP project&#x27;s own words · modelcontextprotocol.io.
+- Where &#x27;connector&#x27; fits: A connector is an MCP server that you have added to your assistant. Claude says connector ChatGPT says app or plugin Gemini says connected app
+- What a server offers: Tools : things it can do, such as find an order or check a calendar Resources : things it can show, such as a file or a report Prompts : ready-made requests Not every assistant supports all three. Tools are the common part.
+- Remote and local: Remote lives on the internet, at an address. You add it and it works on all your devices. Local runs on your own computer. Good for your own files; works only there. The connectors in an assistant&#x27;s directory are remote ones.
+- What MCP is not: It is not the AI model : it is the link between the model and a service It does not make an answer true : the answer is only as good as the service behind it It is not a guarantee of safety : you still choose whom to trust
+- From our research: do they answer?: More than 44,000 public connectors we read from the official registry About nine in ten listed servers answered our one visit We found · our open study, December 2026. One read-only visit each. Not peer reviewed.
+- Try it with a free, read-only connector: ConnectorCrew.com: 12 read-only tools, no sign-in. Ask it: What can this connector do? How many connectors are in the MCP registry for payments? Works in any assistant that takes a connector address: ConnectorCrew.com/mcp. A pass is not a certification. ConnectorCrew.com is not affiliated with Anthropic, OpenAI, Google or Microsoft.
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.</itunes:summary>
+<enclosure url="https://secular-labs.github.io/connectorcrew-podcast/audio/ep22.m4a" length="1339621" type="audio/x-m4a"/><guid isPermaLink="false">connectorcrew-podcast-s3-e02-spotify</guid>
+<pubDate>Fri, 25 Dec 2026 05:02:00 +0000</pubDate><itunes:duration>324</itunes:duration><itunes:episode>2</itunes:episode><itunes:season>3</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://connectorcrew.com/research-mcp-registry-count</link></item><item><title>ConnectorCrew.com: ChatGPT MCP: how to add and use a connector in ChatGPT</title><description>ChatGPT MCP, for people who use ChatGPT: what ChatGPT calls a connector, which plans can add a custom MCP server, the steps OpenAI&#x27;s help page gives, what OpenAI says about safety, and why a connector that is in Claude&#x27;s directory may not be in ChatGPT&#x27;s yet. The steps are drawn, not screenshots, as OpenAI&#x27;s brand rules ask.
+
+Questions answered in this episode:
+- How do I add an MCP server to ChatGPT?
+- Does ChatGPT support MCP?
+- Which ChatGPT plans can add a custom MCP connector?
+- Do I need developer mode to add an MCP server to ChatGPT?
+- What is the ChatGPT MCP server URL field for?
+
+Read more: https://connectorcrew.com/mcp-directories
+Free tools: https://connectorcrew.com
+All guides and studies: https://connectorcrew.com/research
+
+MCP in every assistant is season 3 of Build Your Own Connector, from ConnectorCrew.com: ten episodes for people who use MCP connectors in Claude, ChatGPT, Gemini and Microsoft Copilot. Next: season 3, episode 4, Gemini MCP: how connectors work in Gemini.
+
+Key points, slide by slide:
+- What ChatGPT calls them: In ChatGPT a connector is called an app , or a plugin . Underneath, many of them are MCP servers: the same standard Claude uses. The steps in this episode are drawn by us. OpenAI&#x27;s brand rules ask app makers not to use ChatGPT screenshots.
+- Two kinds: Listed apps : reviewed by OpenAI and offered inside ChatGPT Custom MCP servers : added by address, by a workspace&#x27;s admin or owner OpenAI says · help.openai.com, read 25 December 2026.
+- Which plans can add a custom server: Business admins and owners create and publish them for the workspace Enterprise and Edu admins and owners; admins can also let chosen members create them Where ChatGPT on the web OpenAI says · help.openai.com, read 25 December 2026. Plans change: check the page.
+- The steps OpenAI gives: Open Plugins Select the plus button, then Add custom MCP server Give it a name Enter the server&#x27;s public https address Set up sign-in, if the server needs it Read the risk warning and tick the box Create it, then review the tools it found Drawn by us from OpenAI&#x27;s help page, read 25 December 2026.
+- What OpenAI says about safety: You must acknowledge a risk warning for each server you add Admins test a connection privately before publishing it to the workspace Only admins and owners can publish A custom server is your responsibility, not OpenAI&#x27;s. OpenAI says · help.openai.com, read 25 December 2026.
+- Why the directories differ: Each assistant reviews connectors separately , with its own rules. A connector in Claude&#x27;s directory may not be in ChatGPT&#x27;s yet Ours is listed in Claude. Our ChatGPT listing is still in review. We did · December 2026.
+- Try it with a free, read-only connector: ConnectorCrew.com: 12 read-only tools, no sign-in. Ask it: What can this connector do? What does the ChatGPT directory ask of a connector? Where your workspace allows custom MCP servers, add ours by its address: ConnectorCrew.com/mcp. Our ChatGPT directory listing is still in review. A pass is not a certification. ConnectorCrew.com is not affiliated with Anthropic, OpenAI, Google or Microsoft.
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.</description><itunes:summary>ChatGPT MCP, for people who use ChatGPT: what ChatGPT calls a connector, which plans can add a custom MCP server, the steps OpenAI&#x27;s help page gives, what OpenAI says about safety, and why a connector that is in Claude&#x27;s directory may not be in ChatGPT&#x27;s yet. The steps are drawn, not screenshots, as OpenAI&#x27;s brand rules ask.
+
+Questions answered in this episode:
+- How do I add an MCP server to ChatGPT?
+- Does ChatGPT support MCP?
+- Which ChatGPT plans can add a custom MCP connector?
+- Do I need developer mode to add an MCP server to ChatGPT?
+- What is the ChatGPT MCP server URL field for?
+
+Read more: https://connectorcrew.com/mcp-directories
+Free tools: https://connectorcrew.com
+All guides and studies: https://connectorcrew.com/research
+
+MCP in every assistant is season 3 of Build Your Own Connector, from ConnectorCrew.com: ten episodes for people who use MCP connectors in Claude, ChatGPT, Gemini and Microsoft Copilot. Next: season 3, episode 4, Gemini MCP: how connectors work in Gemini.
+
+Key points, slide by slide:
+- What ChatGPT calls them: In ChatGPT a connector is called an app , or a plugin . Underneath, many of them are MCP servers: the same standard Claude uses. The steps in this episode are drawn by us. OpenAI&#x27;s brand rules ask app makers not to use ChatGPT screenshots.
+- Two kinds: Listed apps : reviewed by OpenAI and offered inside ChatGPT Custom MCP servers : added by address, by a workspace&#x27;s admin or owner OpenAI says · help.openai.com, read 25 December 2026.
+- Which plans can add a custom server: Business admins and owners create and publish them for the workspace Enterprise and Edu admins and owners; admins can also let chosen members create them Where ChatGPT on the web OpenAI says · help.openai.com, read 25 December 2026. Plans change: check the page.
+- The steps OpenAI gives: Open Plugins Select the plus button, then Add custom MCP server Give it a name Enter the server&#x27;s public https address Set up sign-in, if the server needs it Read the risk warning and tick the box Create it, then review the tools it found Drawn by us from OpenAI&#x27;s help page, read 25 December 2026.
+- What OpenAI says about safety: You must acknowledge a risk warning for each server you add Admins test a connection privately before publishing it to the workspace Only admins and owners can publish A custom server is your responsibility, not OpenAI&#x27;s. OpenAI says · help.openai.com, read 25 December 2026.
+- Why the directories differ: Each assistant reviews connectors separately , with its own rules. A connector in Claude&#x27;s directory may not be in ChatGPT&#x27;s yet Ours is listed in Claude. Our ChatGPT listing is still in review. We did · December 2026.
+- Try it with a free, read-only connector: ConnectorCrew.com: 12 read-only tools, no sign-in. Ask it: What can this connector do? What does the ChatGPT directory ask of a connector? Where your workspace allows custom MCP servers, add ours by its address: ConnectorCrew.com/mcp. Our ChatGPT directory listing is still in review. A pass is not a certification. ConnectorCrew.com is not affiliated with Anthropic, OpenAI, Google or Microsoft.
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.</itunes:summary>
+<enclosure url="https://secular-labs.github.io/connectorcrew-podcast/audio/ep23.m4a" length="1243703" type="audio/x-m4a"/><guid isPermaLink="false">connectorcrew-podcast-s3-e03-spotify</guid>
+<pubDate>Fri, 25 Dec 2026 05:03:00 +0000</pubDate><itunes:duration>300</itunes:duration><itunes:episode>3</itunes:episode><itunes:season>3</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://connectorcrew.com/mcp-directories</link></item><item><title>ConnectorCrew.com: Gemini MCP: how connectors work in Gemini</title><description>Gemini MCP, for people who use Gemini: the three different Geminis, how to add a custom app by its MCP address in the Gemini app, who can use that today (adults in the United States, on a personal account, in English), what Google says about safety, and what developers get in Gemini CLI. With the current screen of Google&#x27;s own help page.
+
+Questions answered in this episode:
+- Does Gemini support MCP?
+- How do I add an MCP server to Gemini?
+- What is a custom app in Gemini?
+- Why can I not find Connected Apps in Gemini?
+- Is Gemini MCP available outside the United States?
+
+Read more: https://connectorcrew.com/mcp-directories
+Free tools: https://connectorcrew.com
+All guides and studies: https://connectorcrew.com/research
+
+MCP in every assistant is season 3 of Build Your Own Connector, from ConnectorCrew.com: ten episodes for people who use MCP connectors in Claude, ChatGPT, Gemini and Microsoft Copilot. Next: season 3, episode 5, Copilot MCP: connectors in Microsoft Copilot and Copilot Studio.
+
+Key points, slide by slide:
+- Three Geminis, three answers: Gemini app for everyone: custom apps by MCP address, with limits Gemini Enterprise for companies: an administrator sets it up Gemini CLI for developers: a settings file When someone says Gemini supports MCP, ask which one they mean.
+- Who can add a custom app today: Aged 18 or over, in the United States A personal Google account, not work or school The History setting on English only These are Google&#x27;s words, on the screen. Gemini Apps Help, support.google.com, 25 December 2026. Google and Gemini are trademarks of Google LLC.
+- The steps in the Gemini web app: Go to gemini.google.com on a computer Open Settings , then Connected Apps Under Custom apps, choose Add a custom app Enter the app&#x27;s MCP server address Choose Next, and follow the instructions Google says · support.google.com/gemini, read 25 December 2026. You connect on the web; it then works on the phone too.
+- Make Gemini use it: Type @ and pick your custom app, to make sure Gemini uses it for that request. To stop using it: turn it off under Custom apps. To remove its permissions: unlink it in the same place. Google says · support.google.com/gemini, read 25 December 2026.
+- What Google says about safety: “Google does not control, monitor, or secure third-party MCP servers.” You are responsible for supervising it Understand what actions it supports, and trust its provider, before you connect Google&#x27;s Gemini Apps Help, read 25 December 2026.
+- Gemini CLI, for developers: Servers are listed in a settings file on your computer It can list each server&#x27;s tools and resources It supports both local servers and remote ones Google&#x27;s Gemini CLI documentation, read 25 December 2026. For developers; not needed to use the Gemini app.
+- Try it with a free, read-only connector: ConnectorCrew.com: 12 read-only tools, no sign-in. Ask it: What can this connector do? Check the connector at https://example.com/mcp Where custom apps are available to you, add ours by its address: ConnectorCrew.com/mcp. A pass is not a certification. ConnectorCrew.com is not affiliated with Anthropic, OpenAI, Google or Microsoft.
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.</description><itunes:summary>Gemini MCP, for people who use Gemini: the three different Geminis, how to add a custom app by its MCP address in the Gemini app, who can use that today (adults in the United States, on a personal account, in English), what Google says about safety, and what developers get in Gemini CLI. With the current screen of Google&#x27;s own help page.
+
+Questions answered in this episode:
+- Does Gemini support MCP?
+- How do I add an MCP server to Gemini?
+- What is a custom app in Gemini?
+- Why can I not find Connected Apps in Gemini?
+- Is Gemini MCP available outside the United States?
+
+Read more: https://connectorcrew.com/mcp-directories
+Free tools: https://connectorcrew.com
+All guides and studies: https://connectorcrew.com/research
+
+MCP in every assistant is season 3 of Build Your Own Connector, from ConnectorCrew.com: ten episodes for people who use MCP connectors in Claude, ChatGPT, Gemini and Microsoft Copilot. Next: season 3, episode 5, Copilot MCP: connectors in Microsoft Copilot and Copilot Studio.
+
+Key points, slide by slide:
+- Three Geminis, three answers: Gemini app for everyone: custom apps by MCP address, with limits Gemini Enterprise for companies: an administrator sets it up Gemini CLI for developers: a settings file When someone says Gemini supports MCP, ask which one they mean.
+- Who can add a custom app today: Aged 18 or over, in the United States A personal Google account, not work or school The History setting on English only These are Google&#x27;s words, on the screen. Gemini Apps Help, support.google.com, 25 December 2026. Google and Gemini are trademarks of Google LLC.
+- The steps in the Gemini web app: Go to gemini.google.com on a computer Open Settings , then Connected Apps Under Custom apps, choose Add a custom app Enter the app&#x27;s MCP server address Choose Next, and follow the instructions Google says · support.google.com/gemini, read 25 December 2026. You connect on the web; it then works on the phone too.
+- Make Gemini use it: Type @ and pick your custom app, to make sure Gemini uses it for that request. To stop using it: turn it off under Custom apps. To remove its permissions: unlink it in the same place. Google says · support.google.com/gemini, read 25 December 2026.
+- What Google says about safety: “Google does not control, monitor, or secure third-party MCP servers.” You are responsible for supervising it Understand what actions it supports, and trust its provider, before you connect Google&#x27;s Gemini Apps Help, read 25 December 2026.
+- Gemini CLI, for developers: Servers are listed in a settings file on your computer It can list each server&#x27;s tools and resources It supports both local servers and remote ones Google&#x27;s Gemini CLI documentation, read 25 December 2026. For developers; not needed to use the Gemini app.
+- Try it with a free, read-only connector: ConnectorCrew.com: 12 read-only tools, no sign-in. Ask it: What can this connector do? Check the connector at https://example.com/mcp Where custom apps are available to you, add ours by its address: ConnectorCrew.com/mcp. A pass is not a certification. ConnectorCrew.com is not affiliated with Anthropic, OpenAI, Google or Microsoft.
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.</itunes:summary>
+<enclosure url="https://secular-labs.github.io/connectorcrew-podcast/audio/ep24.m4a" length="1153285" type="audio/x-m4a"/><guid isPermaLink="false">connectorcrew-podcast-s3-e04-spotify</guid>
+<pubDate>Fri, 25 Dec 2026 05:04:00 +0000</pubDate><itunes:duration>278</itunes:duration><itunes:episode>4</itunes:episode><itunes:season>3</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://connectorcrew.com/mcp-directories</link></item><item><title>ConnectorCrew.com: Copilot MCP: connectors in Microsoft Copilot and Copilot Studio</title><description>Copilot MCP, for people whose company uses Microsoft Copilot: where MCP sits at Microsoft, what Copilot Studio is, what an MCP server gives an agent, the two ways to add an existing server, the setting that must be on, how changes are picked up, and Microsoft&#x27;s own advice on trust. With the current screen of Microsoft&#x27;s documentation.
+
+Questions answered in this episode:
+- Does Microsoft Copilot support MCP?
+- How do I add an MCP server in Copilot Studio?
+- What is the MCP onboarding wizard in Copilot Studio?
+- Why are my MCP tools not showing in Copilot Studio?
+- What is generative orchestration?
+
+Read more: https://connectorcrew.com/mcp-directories
+Free tools: https://connectorcrew.com
+All guides and studies: https://connectorcrew.com/research
+
+MCP in every assistant is season 3 of Build Your Own Connector, from ConnectorCrew.com: ten episodes for people who use MCP connectors in Claude, ChatGPT, Gemini and Microsoft Copilot. Next: season 3, episode 6, MCP connector vs MCP server vs MCP client: the difference.
+
+Key points, slide by slide:
+- Where MCP sits at Microsoft: Mainly in Copilot Studio : the tool a company uses to build its own agents. So this is usually set up by someone in your organisation, not by each person in a chat. Microsoft says · learn.microsoft.com, read 25 December 2026.
+- What a server gives an agent: Tools : functions the agent can call to take an action Resources : data the agent can read for more context Microsoft says Copilot Studio supports tools and resources today, not prompts. Microsoft says · learn.microsoft.com, read 25 December 2026.
+- Two ways to add an existing server: The onboarding wizard in Copilot Studio: the way Microsoft recommends A custom connector , made through Power Apps A company can also register a server so that an administrator approves it for everyone. Microsoft Learn, Copilot Studio documentation, 25 December 2026. Microsoft and Copilot are trademarks of the Microsoft group of companies.
+- The setting that must be on: Microsoft says you must turn on generative orchestration to use MCP. And the connection type must be the current one: the older type is no longer supported. Microsoft says · learn.microsoft.com, read 25 December 2026.
+- Changes are picked up automatically: When the server adds, changes or removes a tool, the agent sees it. Useful, and a reason for care: a server&#x27;s operator can change what your agent is able to do. Microsoft says · learn.microsoft.com, read 25 December 2026.
+- Microsoft&#x27;s advice on trust: Before you connect a server: Review the tools and resources it exposes Confirm who operates it Make sure changes to it are controlled Review your connected servers regularly Microsoft says · learn.microsoft.com, read 25 December 2026.
+- No public directory to browse: Microsoft has no single public directory of connectors to browse, the way Claude and ChatGPT do. A public listing goes through Microsoft&#x27;s certification, which asks for a sign-in method. We found · our directory table, read December 2026.
+- Try it with a free, read-only connector: ConnectorCrew.com: 12 read-only tools, no sign-in. Ask it: What can this connector do? What does Microsoft Copilot ask of a connector? In Copilot Studio, add ours in a test agent by its address: ConnectorCrew.com/mcp. It has no sign-in, so it is for private use there. A pass is not a certification. ConnectorCrew.com is not affiliated with Anthropic, OpenAI, Google or Microsoft.
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.</description><itunes:summary>Copilot MCP, for people whose company uses Microsoft Copilot: where MCP sits at Microsoft, what Copilot Studio is, what an MCP server gives an agent, the two ways to add an existing server, the setting that must be on, how changes are picked up, and Microsoft&#x27;s own advice on trust. With the current screen of Microsoft&#x27;s documentation.
+
+Questions answered in this episode:
+- Does Microsoft Copilot support MCP?
+- How do I add an MCP server in Copilot Studio?
+- What is the MCP onboarding wizard in Copilot Studio?
+- Why are my MCP tools not showing in Copilot Studio?
+- What is generative orchestration?
+
+Read more: https://connectorcrew.com/mcp-directories
+Free tools: https://connectorcrew.com
+All guides and studies: https://connectorcrew.com/research
+
+MCP in every assistant is season 3 of Build Your Own Connector, from ConnectorCrew.com: ten episodes for people who use MCP connectors in Claude, ChatGPT, Gemini and Microsoft Copilot. Next: season 3, episode 6, MCP connector vs MCP server vs MCP client: the difference.
+
+Key points, slide by slide:
+- Where MCP sits at Microsoft: Mainly in Copilot Studio : the tool a company uses to build its own agents. So this is usually set up by someone in your organisation, not by each person in a chat. Microsoft says · learn.microsoft.com, read 25 December 2026.
+- What a server gives an agent: Tools : functions the agent can call to take an action Resources : data the agent can read for more context Microsoft says Copilot Studio supports tools and resources today, not prompts. Microsoft says · learn.microsoft.com, read 25 December 2026.
+- Two ways to add an existing server: The onboarding wizard in Copilot Studio: the way Microsoft recommends A custom connector , made through Power Apps A company can also register a server so that an administrator approves it for everyone. Microsoft Learn, Copilot Studio documentation, 25 December 2026. Microsoft and Copilot are trademarks of the Microsoft group of companies.
+- The setting that must be on: Microsoft says you must turn on generative orchestration to use MCP. And the connection type must be the current one: the older type is no longer supported. Microsoft says · learn.microsoft.com, read 25 December 2026.
+- Changes are picked up automatically: When the server adds, changes or removes a tool, the agent sees it. Useful, and a reason for care: a server&#x27;s operator can change what your agent is able to do. Microsoft says · learn.microsoft.com, read 25 December 2026.
+- Microsoft&#x27;s advice on trust: Before you connect a server: Review the tools and resources it exposes Confirm who operates it Make sure changes to it are controlled Review your connected servers regularly Microsoft says · learn.microsoft.com, read 25 December 2026.
+- No public directory to browse: Microsoft has no single public directory of connectors to browse, the way Claude and ChatGPT do. A public listing goes through Microsoft&#x27;s certification, which asks for a sign-in method. We found · our directory table, read December 2026.
+- Try it with a free, read-only connector: ConnectorCrew.com: 12 read-only tools, no sign-in. Ask it: What can this connector do? What does Microsoft Copilot ask of a connector? In Copilot Studio, add ours in a test agent by its address: ConnectorCrew.com/mcp. It has no sign-in, so it is for private use there. A pass is not a certification. ConnectorCrew.com is not affiliated with Anthropic, OpenAI, Google or Microsoft.
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.</itunes:summary>
+<enclosure url="https://secular-labs.github.io/connectorcrew-podcast/audio/ep25.m4a" length="1359280" type="audio/x-m4a"/><guid isPermaLink="false">connectorcrew-podcast-s3-e05-spotify</guid>
+<pubDate>Fri, 25 Dec 2026 05:05:00 +0000</pubDate><itunes:duration>328</itunes:duration><itunes:episode>5</itunes:episode><itunes:season>3</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://connectorcrew.com/mcp-directories</link></item><item><title>ConnectorCrew.com: MCP connector vs MCP server vs MCP client: the difference</title><description>MCP connector, MCP server and MCP client: three names that confuse almost everyone. This episode puts them on one picture, adds the neighbouring words app, plugin and skill, shows which assistant uses which word, and explains why the words matter when you search for help.
+
+Questions answered in this episode:
+- What is the difference between an MCP connector and an MCP server?
+- What is an MCP client?
+- Is an MCP connector the same as a plugin?
+- What is the difference between a skill and a connector?
+- What does ChatGPT call an MCP server?
+
+Read more: https://connectorcrew.com/directory
+Free tools: https://connectorcrew.com
+All guides and studies: https://connectorcrew.com/research
+
+MCP in every assistant is season 3 of Build Your Own Connector, from ConnectorCrew.com: ten episodes for people who use MCP connectors in Claude, ChatGPT, Gemini and Microsoft Copilot. Next: season 3, episode 7, MCP gateway: what it is and whether you need one.
+
+Key points, slide by slide:
+- Three names on one picture: You ask your assistant a question MCP client inside the assistant: it speaks to the server MCP server, which you know as a connector the service&#x27;s side: it answers
+- MCP server: the service&#x27;s side: Built and run by the service , not by the assistant. It publishes a list of tools It answers when the assistant calls one Its maker can change it at any time
+- MCP client: the part inside the assistant: You never install it, and you rarely see it. When people search for “MCP client”, they usually mean an assistant that supports MCP : Claude, ChatGPT, Gemini, or a code editor.
+- Connector: the name users see: A connector is a server you have added. In a directory, each one shows its tools, whether it needs sign-in, and who is behind it. connectorcrew.com/directory, 25 December 2026. Our own site.
+- Neighbouring words: App ChatGPT&#x27;s word, and also a connector that shows its own screen Plugin a bundle: it may hold a connector, skills and more Skill instructions that teach the assistant how to do a task Connector gives the assistant access to a service
+- Which assistant uses which word: Claude connector ChatGPT app, plugin Gemini connected app, custom app Copilot Studio MCP server, tool Developers MCP server As each company&#x27;s own pages read on 25 December 2026.
+- Why the words matter: Search with the word your assistant uses. Looking for help in ChatGPT? Search “app” or “plugin” In Claude? Search “connector” For a developer&#x27;s answer? Search “MCP server”
+- Try it with a free, read-only connector: ConnectorCrew.com: 12 read-only tools, no sign-in. Ask it: Find the connector for a service I use What tools does the connector at https://example.com/mcp offer? Our directory lists public connectors from the official MCP Registry; it is not a list of any assistant&#x27;s own directory. A pass is not a certification. ConnectorCrew.com is not affiliated with Anthropic, OpenAI, Google or Microsoft.
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.</description><itunes:summary>MCP connector, MCP server and MCP client: three names that confuse almost everyone. This episode puts them on one picture, adds the neighbouring words app, plugin and skill, shows which assistant uses which word, and explains why the words matter when you search for help.
+
+Questions answered in this episode:
+- What is the difference between an MCP connector and an MCP server?
+- What is an MCP client?
+- Is an MCP connector the same as a plugin?
+- What is the difference between a skill and a connector?
+- What does ChatGPT call an MCP server?
+
+Read more: https://connectorcrew.com/directory
+Free tools: https://connectorcrew.com
+All guides and studies: https://connectorcrew.com/research
+
+MCP in every assistant is season 3 of Build Your Own Connector, from ConnectorCrew.com: ten episodes for people who use MCP connectors in Claude, ChatGPT, Gemini and Microsoft Copilot. Next: season 3, episode 7, MCP gateway: what it is and whether you need one.
+
+Key points, slide by slide:
+- Three names on one picture: You ask your assistant a question MCP client inside the assistant: it speaks to the server MCP server, which you know as a connector the service&#x27;s side: it answers
+- MCP server: the service&#x27;s side: Built and run by the service , not by the assistant. It publishes a list of tools It answers when the assistant calls one Its maker can change it at any time
+- MCP client: the part inside the assistant: You never install it, and you rarely see it. When people search for “MCP client”, they usually mean an assistant that supports MCP : Claude, ChatGPT, Gemini, or a code editor.
+- Connector: the name users see: A connector is a server you have added. In a directory, each one shows its tools, whether it needs sign-in, and who is behind it. connectorcrew.com/directory, 25 December 2026. Our own site.
+- Neighbouring words: App ChatGPT&#x27;s word, and also a connector that shows its own screen Plugin a bundle: it may hold a connector, skills and more Skill instructions that teach the assistant how to do a task Connector gives the assistant access to a service
+- Which assistant uses which word: Claude connector ChatGPT app, plugin Gemini connected app, custom app Copilot Studio MCP server, tool Developers MCP server As each company&#x27;s own pages read on 25 December 2026.
+- Why the words matter: Search with the word your assistant uses. Looking for help in ChatGPT? Search “app” or “plugin” In Claude? Search “connector” For a developer&#x27;s answer? Search “MCP server”
+- Try it with a free, read-only connector: ConnectorCrew.com: 12 read-only tools, no sign-in. Ask it: Find the connector for a service I use What tools does the connector at https://example.com/mcp offer? Our directory lists public connectors from the official MCP Registry; it is not a list of any assistant&#x27;s own directory. A pass is not a certification. ConnectorCrew.com is not affiliated with Anthropic, OpenAI, Google or Microsoft.
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.</itunes:summary>
+<enclosure url="https://secular-labs.github.io/connectorcrew-podcast/audio/ep26.m4a" length="1255773" type="audio/x-m4a"/><guid isPermaLink="false">connectorcrew-podcast-s3-e06-spotify</guid>
+<pubDate>Fri, 25 Dec 2026 05:06:00 +0000</pubDate><itunes:duration>303</itunes:duration><itunes:episode>6</itunes:episode><itunes:season>3</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://connectorcrew.com/directory</link></item><item><title>ConnectorCrew.com: MCP gateway: what it is and whether you need one</title><description>MCP gateway explained for people deciding whether they need one: the problem it solves, what a gateway is, what it adds, who does not need one, when a company starts to, what it costs, and what a gateway does not do. No product is named.
+
+Questions answered in this episode:
+- What is an MCP gateway?
+- Do I need an MCP gateway?
+- What is the difference between an MCP gateway and an MCP server?
+- When should a company use an MCP gateway?
+- What are the drawbacks of an MCP gateway?
+
+Read more: https://connectorcrew.com/research-mcp-security
+Free tools: https://connectorcrew.com
+All guides and studies: https://connectorcrew.com/research
+
+MCP in every assistant is season 3 of Build Your Own Connector, from ConnectorCrew.com: ten episodes for people who use MCP connectors in Claude, ChatGPT, Gemini and Microsoft Copilot. Next: season 3, episode 8, MCP apps: what they are and where they run.
+
+Key points, slide by slide:
+- The problem: One person, three connectors: easy. Fifty people, twenty connectors: who may use what, and who used what?
+- What a gateway is: One door in front of many connectors. The assistant talks to the gateway. The gateway talks to the connectors. A general explanation. Many public articles on gateways are written by companies that sell one, so we name none.
+- What it adds: Rules in one place: who may use which connector, and which tools Records in one place: what was used, and when Credentials in one place: people do not each hold the keys
+- Who does not need one: A single person, or a small team, with a few connectors. Your assistant already keeps the list, the sign-ins and the on-off switches. A gateway would be one more thing to run.
+- When a company starts to: Connectors are shared across teams There are rules about records or approvals The same sign-ins are being set up again and again Nobody can say which connectors are in use
+- The cost: One more system to run and keep up A little delay on every call One place that, if it fails, stops everything A middle path: send only the risky connectors through it.
+- What a gateway does not do: It controls who reaches a connector. It does not tell you whether the connector is honest . We found: 2,066 open servers with tools named create, send, delete or update mark none of their tools. We found · our open study, December 2026.
+- Try it with a free, read-only connector: ConnectorCrew.com: 12 read-only tools, no sign-in. Ask it: Check the security basics of https://example.com/mcp Check https://example.com/mcp against the directory rules Our checks read a connector from outside. They do not replace a gateway, and a gateway does not replace them. A pass is not a certification. ConnectorCrew.com is not affiliated with Anthropic, OpenAI, Google or Microsoft.
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.</description><itunes:summary>MCP gateway explained for people deciding whether they need one: the problem it solves, what a gateway is, what it adds, who does not need one, when a company starts to, what it costs, and what a gateway does not do. No product is named.
+
+Questions answered in this episode:
+- What is an MCP gateway?
+- Do I need an MCP gateway?
+- What is the difference between an MCP gateway and an MCP server?
+- When should a company use an MCP gateway?
+- What are the drawbacks of an MCP gateway?
+
+Read more: https://connectorcrew.com/research-mcp-security
+Free tools: https://connectorcrew.com
+All guides and studies: https://connectorcrew.com/research
+
+MCP in every assistant is season 3 of Build Your Own Connector, from ConnectorCrew.com: ten episodes for people who use MCP connectors in Claude, ChatGPT, Gemini and Microsoft Copilot. Next: season 3, episode 8, MCP apps: what they are and where they run.
+
+Key points, slide by slide:
+- The problem: One person, three connectors: easy. Fifty people, twenty connectors: who may use what, and who used what?
+- What a gateway is: One door in front of many connectors. The assistant talks to the gateway. The gateway talks to the connectors. A general explanation. Many public articles on gateways are written by companies that sell one, so we name none.
+- What it adds: Rules in one place: who may use which connector, and which tools Records in one place: what was used, and when Credentials in one place: people do not each hold the keys
+- Who does not need one: A single person, or a small team, with a few connectors. Your assistant already keeps the list, the sign-ins and the on-off switches. A gateway would be one more thing to run.
+- When a company starts to: Connectors are shared across teams There are rules about records or approvals The same sign-ins are being set up again and again Nobody can say which connectors are in use
+- The cost: One more system to run and keep up A little delay on every call One place that, if it fails, stops everything A middle path: send only the risky connectors through it.
+- What a gateway does not do: It controls who reaches a connector. It does not tell you whether the connector is honest . We found: 2,066 open servers with tools named create, send, delete or update mark none of their tools. We found · our open study, December 2026.
+- Try it with a free, read-only connector: ConnectorCrew.com: 12 read-only tools, no sign-in. Ask it: Check the security basics of https://example.com/mcp Check https://example.com/mcp against the directory rules Our checks read a connector from outside. They do not replace a gateway, and a gateway does not replace them. A pass is not a certification. ConnectorCrew.com is not affiliated with Anthropic, OpenAI, Google or Microsoft.
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.</itunes:summary>
+<enclosure url="https://secular-labs.github.io/connectorcrew-podcast/audio/ep27.m4a" length="1191699" type="audio/x-m4a"/><guid isPermaLink="false">connectorcrew-podcast-s3-e07-spotify</guid>
+<pubDate>Fri, 25 Dec 2026 05:07:00 +0000</pubDate><itunes:duration>288</itunes:duration><itunes:episode>7</itunes:episode><itunes:season>3</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://connectorcrew.com/research-mcp-security</link></item><item><title>ConnectorCrew.com: MCP apps: what they are and where they run</title><description>MCP apps, for people who use them: what it means when a connector shows its own screen inside the conversation, what you can do in one, what asks for your approval, where they work, how ChatGPT describes its own MCP apps, and the one caution that applies to all of them.
+
+Questions answered in this episode:
+- What are MCP apps?
+- What is an interactive connector in Claude?
+- What is the difference between an MCP app and an MCP server?
+- Where do MCP apps work?
+- Do clicks in an MCP app take effect immediately?
+
+Read more: https://connectorcrew.com/mcp-directories
+Free tools: https://connectorcrew.com
+All guides and studies: https://connectorcrew.com/research
+
+MCP in every assistant is season 3 of Build Your Own Connector, from ConnectorCrew.com: ten episodes for people who use MCP connectors in Claude, ChatGPT, Gemini and Microsoft Copilot. Next: season 3, episode 9, MCP OAuth: why a connector asks you to sign in.
+
+Key points, slide by slide:
+- A connector that shows something: Most connectors answer in words. An MCP app shows its own screen inside the conversation: a board, a chart, a form. Anthropic calls these interactive connectors · claude.com/docs, read 25 December 2026.
+- What you can do in one: Click, filter and edit, without leaving the conversation Ask the assistant for a different view, and the screen changes Each one looks different: the service&#x27;s own developer builds it Anthropic says · claude.com/docs, read 25 December 2026.
+- Some actions take effect at once: Some of what you select in the app takes effect in the service immediately . Know what asks for your approval, and what does not, before you start clicking. Anthropic says · claude.com/docs, read 25 December 2026.
+- Where they work, and how to find them: On the web, in the desktop app, and on iPhone and Android In Claude&#x27;s directory, look for In-chat UI to see only interactive connectors On a listing in Claude&#x27;s directory, some app features are available only when the listing is Verified Anthropic says · claude.com/docs, read 25 December 2026.
+- ChatGPT&#x27;s MCP apps: OpenAI describes it the same way: a server can offer tools with no screen of its own, and an MCP app adds an interactive screen to those tools. OpenAI says · help.openai.com, read 25 December 2026.
+- The same trust question: An app is made by the connector&#x27;s developer, not by the assistant. It can show whatever the developer chooses Your clicks go to that service So ask the same question: who is behind it?
+- Try it with a free, read-only connector: ConnectorCrew.com: 12 read-only tools, no sign-in. Ask it: What can this connector do? Check the connector at https://example.com/mcp Ours has no app: it answers in text only. A pass is not a certification. ConnectorCrew.com is not affiliated with Anthropic, OpenAI, Google or Microsoft.
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.</description><itunes:summary>MCP apps, for people who use them: what it means when a connector shows its own screen inside the conversation, what you can do in one, what asks for your approval, where they work, how ChatGPT describes its own MCP apps, and the one caution that applies to all of them.
+
+Questions answered in this episode:
+- What are MCP apps?
+- What is an interactive connector in Claude?
+- What is the difference between an MCP app and an MCP server?
+- Where do MCP apps work?
+- Do clicks in an MCP app take effect immediately?
+
+Read more: https://connectorcrew.com/mcp-directories
+Free tools: https://connectorcrew.com
+All guides and studies: https://connectorcrew.com/research
+
+MCP in every assistant is season 3 of Build Your Own Connector, from ConnectorCrew.com: ten episodes for people who use MCP connectors in Claude, ChatGPT, Gemini and Microsoft Copilot. Next: season 3, episode 9, MCP OAuth: why a connector asks you to sign in.
+
+Key points, slide by slide:
+- A connector that shows something: Most connectors answer in words. An MCP app shows its own screen inside the conversation: a board, a chart, a form. Anthropic calls these interactive connectors · claude.com/docs, read 25 December 2026.
+- What you can do in one: Click, filter and edit, without leaving the conversation Ask the assistant for a different view, and the screen changes Each one looks different: the service&#x27;s own developer builds it Anthropic says · claude.com/docs, read 25 December 2026.
+- Some actions take effect at once: Some of what you select in the app takes effect in the service immediately . Know what asks for your approval, and what does not, before you start clicking. Anthropic says · claude.com/docs, read 25 December 2026.
+- Where they work, and how to find them: On the web, in the desktop app, and on iPhone and Android In Claude&#x27;s directory, look for In-chat UI to see only interactive connectors On a listing in Claude&#x27;s directory, some app features are available only when the listing is Verified Anthropic says · claude.com/docs, read 25 December 2026.
+- ChatGPT&#x27;s MCP apps: OpenAI describes it the same way: a server can offer tools with no screen of its own, and an MCP app adds an interactive screen to those tools. OpenAI says · help.openai.com, read 25 December 2026.
+- The same trust question: An app is made by the connector&#x27;s developer, not by the assistant. It can show whatever the developer chooses Your clicks go to that service So ask the same question: who is behind it?
+- Try it with a free, read-only connector: ConnectorCrew.com: 12 read-only tools, no sign-in. Ask it: What can this connector do? Check the connector at https://example.com/mcp Ours has no app: it answers in text only. A pass is not a certification. ConnectorCrew.com is not affiliated with Anthropic, OpenAI, Google or Microsoft.
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.</itunes:summary>
+<enclosure url="https://secular-labs.github.io/connectorcrew-podcast/audio/ep28.m4a" length="1067782" type="audio/x-m4a"/><guid isPermaLink="false">connectorcrew-podcast-s3-e08-spotify</guid>
+<pubDate>Fri, 25 Dec 2026 05:08:00 +0000</pubDate><itunes:duration>258</itunes:duration><itunes:episode>8</itunes:episode><itunes:season>3</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://connectorcrew.com/mcp-directories</link></item><item><title>ConnectorCrew.com: MCP OAuth: why a connector asks you to sign in</title><description>MCP OAuth for people who use connectors: why some connectors ask you to sign in and others do not, what happens when you press Connect, what you are approving, why the assistant never sees your password, why it sometimes asks again, how to withdraw access, and the warning signs to look for.
+
+Questions answered in this episode:
+- Why does an MCP connector ask me to sign in?
+- What is MCP OAuth?
+- Does the AI assistant see my password?
+- What am I approving when I connect an MCP server?
+- How do I remove a connector&#x27;s access to my account?
+
+Read more: https://connectorcrew.com/research-mcp-sign-in
+Free tools: https://connectorcrew.com
+All guides and studies: https://connectorcrew.com/research
+
+MCP in every assistant is season 3 of Build Your Own Connector, from ConnectorCrew.com: ten episodes for people who use MCP connectors in Claude, ChatGPT, Gemini and Microsoft Copilot. Next: season 3, episode 10, MCP vs API, and how to pick the best MCP servers.
+
+Key points, slide by slide:
+- Why some ask and others do not: A connector that gives public information needs no sign-in. A connector that touches your account must know it is you.
+- What happens when you press Connect: Your assistant sends you to the service&#x27;s own login page You sign in there, as you normally would The service asks what you allow You approve, and you are sent back to the assistant This way of signing in is called OAuth.
+- What you are approving: Read the list before you approve. Read your information, or also change it? All of it, or one part? If the list asks for more than the job needs, stop
+- The assistant never sees your password: You type your password on the service&#x27;s page, not in the assistant. The assistant receives a pass : limited to what you approved, and able to be withdrawn.
+- Why it sometimes asks again: Passes expire, on purpose. Usually the assistant renews one quietly. Sometimes it cannot, and you are asked to sign in again. That is the system working, not a fault.
+- How to withdraw access: In the assistant : disconnect or remove the connector In the service : look for connected apps, or security, in your account settings, and remove the assistant there Do both when you stop using a connector for good.
+- Warning signs: A login page whose address is not the service&#x27;s own Being asked to paste your password or a key into the chat A list of permissions far wider than the job We found · four in ten public connectors ask for sign-in; nine in ten of those publish it the standard way. Our open study, December 2026.
+- Try it with a free, read-only connector: ConnectorCrew.com: 12 read-only tools, no sign-in. Ask it: What can this connector do? Does the connector at https://example.com/mcp need sign-in? Ours has no sign-in, so nothing is approved and nothing needs withdrawing. A pass is not a certification. ConnectorCrew.com is not affiliated with Anthropic, OpenAI, Google or Microsoft.
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.</description><itunes:summary>MCP OAuth for people who use connectors: why some connectors ask you to sign in and others do not, what happens when you press Connect, what you are approving, why the assistant never sees your password, why it sometimes asks again, how to withdraw access, and the warning signs to look for.
+
+Questions answered in this episode:
+- Why does an MCP connector ask me to sign in?
+- What is MCP OAuth?
+- Does the AI assistant see my password?
+- What am I approving when I connect an MCP server?
+- How do I remove a connector&#x27;s access to my account?
+
+Read more: https://connectorcrew.com/research-mcp-sign-in
+Free tools: https://connectorcrew.com
+All guides and studies: https://connectorcrew.com/research
+
+MCP in every assistant is season 3 of Build Your Own Connector, from ConnectorCrew.com: ten episodes for people who use MCP connectors in Claude, ChatGPT, Gemini and Microsoft Copilot. Next: season 3, episode 10, MCP vs API, and how to pick the best MCP servers.
+
+Key points, slide by slide:
+- Why some ask and others do not: A connector that gives public information needs no sign-in. A connector that touches your account must know it is you.
+- What happens when you press Connect: Your assistant sends you to the service&#x27;s own login page You sign in there, as you normally would The service asks what you allow You approve, and you are sent back to the assistant This way of signing in is called OAuth.
+- What you are approving: Read the list before you approve. Read your information, or also change it? All of it, or one part? If the list asks for more than the job needs, stop
+- The assistant never sees your password: You type your password on the service&#x27;s page, not in the assistant. The assistant receives a pass : limited to what you approved, and able to be withdrawn.
+- Why it sometimes asks again: Passes expire, on purpose. Usually the assistant renews one quietly. Sometimes it cannot, and you are asked to sign in again. That is the system working, not a fault.
+- How to withdraw access: In the assistant : disconnect or remove the connector In the service : look for connected apps, or security, in your account settings, and remove the assistant there Do both when you stop using a connector for good.
+- Warning signs: A login page whose address is not the service&#x27;s own Being asked to paste your password or a key into the chat A list of permissions far wider than the job We found · four in ten public connectors ask for sign-in; nine in ten of those publish it the standard way. Our open study, December 2026.
+- Try it with a free, read-only connector: ConnectorCrew.com: 12 read-only tools, no sign-in. Ask it: What can this connector do? Does the connector at https://example.com/mcp need sign-in? Ours has no sign-in, so nothing is approved and nothing needs withdrawing. A pass is not a certification. ConnectorCrew.com is not affiliated with Anthropic, OpenAI, Google or Microsoft.
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.</itunes:summary>
+<enclosure url="https://secular-labs.github.io/connectorcrew-podcast/audio/ep29.m4a" length="1214354" type="audio/x-m4a"/><guid isPermaLink="false">connectorcrew-podcast-s3-e09-spotify</guid>
+<pubDate>Fri, 25 Dec 2026 05:09:00 +0000</pubDate><itunes:duration>294</itunes:duration><itunes:episode>9</itunes:episode><itunes:season>3</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://connectorcrew.com/research-mcp-sign-in</link></item><item><title>ConnectorCrew.com: MCP vs API, and how to pick the best MCP servers</title><description>MCP vs API in simple terms, and a way to judge the best MCP servers for yourself: what the difference is, how the two work together, why best-of lists disagree, five things to check on any connector, what a readiness score is and is not, and where to look a connector up. We publish no ranking of other people&#x27;s connectors.
+
+Questions answered in this episode:
+- What is the difference between MCP and an API?
+- Is MCP replacing APIs?
+- What are the best MCP servers?
+- How do I know if an MCP server is good?
+- What is an MCP readiness score?
+
+Read more: https://connectorcrew.com/directory
+Free tools: https://connectorcrew.com
+All guides and studies: https://connectorcrew.com/research
+
+MCP in every assistant is season 3 of Build Your Own Connector, from ConnectorCrew.com: ten episodes for people who use MCP connectors in Claude, ChatGPT, Gemini and Microsoft Copilot. This is the last episode of season 3.
+
+Key points, slide by slide:
+- MCP vs API in one line: An API is a service&#x27;s door for programmers . MCP is a door an assistant can use by itself.
+- They work together: Most connectors are built on top of an API. The API does the work. MCP describes that work in a way an assistant understands. So it is rarely one or the other.
+- Why best-of lists disagree: Every “best MCP servers” list is one person&#x27;s choice. Best for a developer is not best for a shop owner Lists age fast: connectors change every week Some lists are paid for
+- Five things to check: Who runs it? A name and a contact Is it on the owner&#x27;s own domain ? Do its tools say what they do: read , or change ? Does it need sign-in , and for what? Has it been updated lately?
+- What a readiness score is: Our directory gives each connector a score out of 100. It measures readiness : what the connector publishes about itself It does not measure quality, safety or usefulness connectorcrew.com/directory, 25 December 2026. Our own site.
+- Where to look a connector up: The official MCP Registry : the open list that many others read from Your assistant&#x27;s own directory : what it has reviewed Open directories such as ours: details read from the connector itself Check more than one.
+- The season in one slide: Claude: add and use a connector What MCP is ChatGPT: who can add one, and how Gemini: who can use it today Microsoft Copilot Studio Connector, server and client Gateways MCP apps Signing in MCP and API, and judging a connector
+- Try it with a free, read-only connector: ConnectorCrew.com: 12 read-only tools, no sign-in. Ask it: Look up the connector for a service I use How ready is the connector at https://example.com/mcp? We publish no ranking of other people&#x27;s connectors. A score measures readiness, not quality. A pass is not a certification. ConnectorCrew.com is not affiliated with Anthropic, OpenAI, Google or Microsoft.
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.</description><itunes:summary>MCP vs API in simple terms, and a way to judge the best MCP servers for yourself: what the difference is, how the two work together, why best-of lists disagree, five things to check on any connector, what a readiness score is and is not, and where to look a connector up. We publish no ranking of other people&#x27;s connectors.
+
+Questions answered in this episode:
+- What is the difference between MCP and an API?
+- Is MCP replacing APIs?
+- What are the best MCP servers?
+- How do I know if an MCP server is good?
+- What is an MCP readiness score?
+
+Read more: https://connectorcrew.com/directory
+Free tools: https://connectorcrew.com
+All guides and studies: https://connectorcrew.com/research
+
+MCP in every assistant is season 3 of Build Your Own Connector, from ConnectorCrew.com: ten episodes for people who use MCP connectors in Claude, ChatGPT, Gemini and Microsoft Copilot. This is the last episode of season 3.
+
+Key points, slide by slide:
+- MCP vs API in one line: An API is a service&#x27;s door for programmers . MCP is a door an assistant can use by itself.
+- They work together: Most connectors are built on top of an API. The API does the work. MCP describes that work in a way an assistant understands. So it is rarely one or the other.
+- Why best-of lists disagree: Every “best MCP servers” list is one person&#x27;s choice. Best for a developer is not best for a shop owner Lists age fast: connectors change every week Some lists are paid for
+- Five things to check: Who runs it? A name and a contact Is it on the owner&#x27;s own domain ? Do its tools say what they do: read , or change ? Does it need sign-in , and for what? Has it been updated lately?
+- What a readiness score is: Our directory gives each connector a score out of 100. It measures readiness : what the connector publishes about itself It does not measure quality, safety or usefulness connectorcrew.com/directory, 25 December 2026. Our own site.
+- Where to look a connector up: The official MCP Registry : the open list that many others read from Your assistant&#x27;s own directory : what it has reviewed Open directories such as ours: details read from the connector itself Check more than one.
+- The season in one slide: Claude: add and use a connector What MCP is ChatGPT: who can add one, and how Gemini: who can use it today Microsoft Copilot Studio Connector, server and client Gateways MCP apps Signing in MCP and API, and judging a connector
+- Try it with a free, read-only connector: ConnectorCrew.com: 12 read-only tools, no sign-in. Ask it: Look up the connector for a service I use How ready is the connector at https://example.com/mcp? We publish no ranking of other people&#x27;s connectors. A score measures readiness, not quality. A pass is not a certification. ConnectorCrew.com is not affiliated with Anthropic, OpenAI, Google or Microsoft.
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.</itunes:summary>
+<enclosure url="https://secular-labs.github.io/connectorcrew-podcast/audio/ep30.m4a" length="1228892" type="audio/x-m4a"/><guid isPermaLink="false">connectorcrew-podcast-s3-e10-spotify</guid>
+<pubDate>Fri, 25 Dec 2026 05:10:00 +0000</pubDate><itunes:duration>297</itunes:duration><itunes:episode>10</itunes:episode><itunes:season>3</itunes:season><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit><link>https://connectorcrew.com/directory</link></item>
 </channel></rss>

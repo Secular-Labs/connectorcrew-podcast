@@ -1,0 +1,53 @@
+ConnectorCrew.com: Claude MCP: how to add and use a connector in Claude
+Build Your Own Connector: a ConnectorCrew.com podcast, season 3, episode 1 of 10
+
+ConnectorCrew.com: Claude MCP: how to add and use a connector in Claude
+
+Welcome to MCP in every assistant, season three of Build Your Own Connector, a podcast from ConnectorCrew.com. This is episode one: Claude MCP. How to add and use a connector in Claude. A note before we start. This episode is read by a computer-generated voice, from a script written by our team. ConnectorCrew.com is a project of Secular Labs, and we are independent. We are not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory.
+
+
+What Claude MCP means for you
+
+Welcome to season three. The first two seasons were for people who build connectors. This one is for people who use them. And we start with the most searched phrase of all: Claude MCP. What does it mean for you, as a user? A connector links Claude to an app or a service: your calendar, your documents, your task list. Then Claude can find things there, and act for you. MCP is the standard underneath. You do not need to know how it works to use one. Let us add one.
+
+
+Two ways to add a connector
+
+There are two ways to add a connector in Claude. The first is the directory. It is the catalogue inside Claude, and you can see it on the slide. You search for a service, or browse by category. The second way is by address. If a connector is not in the directory, and you have its address, you can add it yourself as a custom connector. Both work the same way once they are connected. The difference is how much Anthropic has looked at them, and we come to that in a moment.
+
+
+From the directory, step by step
+
+Here are the steps, from Anthropic's own page. One: open Connectors. In the desktop app, choose customize, and then connectors. Two: search for the service you want, and open its page. Three: select connect, or add, whichever the page shows. Four: if the service needs it, Claude sends you to that service's own sign-in page. Sign in, read what access is being asked for, and approve it. Five: the connector now appears in your list. A connector that needs no sign-in connects at once.
+
+
+Verified, Community and Custom
+
+Every connector carries a label, and it is worth reading. Verified means Anthropic has tested its tools. It shows a checkmark. Community means the connector was screened automatically, but not reviewed in depth. Custom means you added it yourself, and Anthropic has not reviewed it at all. On the slide you can see our own listing. It says Community, and under it, Anthropic's own note: only connect developers you trust. That advice is right, and it applies to us as much as to anyone.
+
+
+Switch it on in the conversation
+
+Here is the step people miss. Connected does not mean in use. You choose, in each conversation, whether Claude may use a connector. So if you ask a question and Claude does not use your connector, check that it is switched on for that conversation. Once connected, it works on the web, in the desktop app, and on your phone. And depending on what the tool does, Claude may ask for your approval before it takes an action.
+
+
+Adding one by its address
+
+What if the connector you want is not in the directory? If you have its address, you can add it as a custom connector. Anthropic's page says any plan can do this. One thing to know. Claude reaches the connector from Anthropic's servers, not from your computer. So the connector must be on the public internet. On a Team or Enterprise plan, an owner adds it for the whole organisation, and then each member connects their own account. And Anthropic warns you plainly: a custom connector is an unverified service.
+
+
+Staying safe
+
+A few habits keep you safe, and they come from Anthropic's own advice. Only connect services from people and companies you trust. When you sign in, read the access you are being asked to approve. Remember that the maker of a connector can change its tools at any time, so a connector you checked last month may do more today. And when you no longer need one, turn it off, or disconnect it. It takes a few seconds.
+
+
+What ConnectorCrew.com does
+
+In the next episode: what is MCP? Server, client and connector, in plain words. A last word on who we are. ConnectorCrew.com is a free toolbox for people building MCP connectors: tools to plan, check and list one. We also keep a public directory of more than forty-four thousand public MCP connectors, read from the official registry every week. You can look up any connector there, and see its readiness score, its tools and their markings, whether it needs sign-in, and whether its owner is verified. So you can check a connector before you trust it. We publish our research openly, with the data. And if you would rather have a connector built for you, we build and test it, and hand over the code. You can set it up on your own hosting, or ask us for help.
+
+
+Try it with a free, read-only connector
+
+If you want to try all of this safely, use a connector that cannot change anything. Ours is free, read-only, and needs no sign-in. In Claude, open the directory, search for ConnectorCrew.com, and add it. Switch it on in a conversation. Then ask what it can do, or give it the address of any connector and ask it to check that connector. You will see the whole flow, from adding to using, with nothing at risk. Two cautions. Menus and plans change, so check each company's own page before you rely on a step. And we are independent: ConnectorCrew.com is not affiliated with Anthropic, OpenAI, Google or Microsoft. Thank you for listening. You will find everything at ConnectorCrew.com.
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.

@@ -1,0 +1,58 @@
+ConnectorCrew.com: What is MCP? Server, client and connector in plain words
+Build Your Own Connector: a ConnectorCrew.com podcast, season 3, episode 2 of 10
+
+ConnectorCrew.com: What is MCP? Server, client and connector in plain words
+
+Welcome to MCP in every assistant, season three of Build Your Own Connector, a podcast from ConnectorCrew.com. This is episode two: what is MCP? Server, client and connector, in plain words. A note before we start. This episode is read by a computer-generated voice, from a script written by our team. ConnectorCrew.com is a project of Secular Labs, and we are independent. We are not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory.
+
+
+MCP in one sentence
+
+What is MCP? Here is the one-sentence answer. MCP, the Model Context Protocol, is an agreed way for an AI assistant to talk to an outside service. A protocol is simply an agreed way for two programs to talk. This one was first published by Anthropic, in November twenty twenty-four, and it is an open standard. Anyone may build with it. Claude, ChatGPT, Gemini and Microsoft Copilot can all use it today.
+
+
+Why it exists
+
+Why does it exist? Think about the time before it. Every assistant needed its own add-on for every service. A company that wanted to work with four assistants had to build four different things. With MCP, a service builds one connector, and several assistants can use it. That is why you may see the same connector in Claude, in ChatGPT and in Gemini. For you, as a user, it means more services to choose from, sooner.
+
+
+Three words people mix up
+
+Three words get mixed up all the time: host, client and server. The host is the assistant you use. Claude, ChatGPT, Gemini. The client is a small part inside the assistant, that speaks MCP. You rarely see it, and you never need to set it up. The server is the service's side. It waits for the assistant's requests, and answers them. So when someone says MCP server, they mean the piece that a service has built, so that assistants can use it.
+
+
+Where 'connector' fits
+
+So where does the word connector fit? A connector is an MCP server that you have added to your assistant. It is the user's word for the same thing. And each assistant has its own word. Claude says connector. ChatGPT says app, or plugin. Gemini says connected app. They all mean a service that your assistant can now reach. We give this a whole episode later in the season, because the words matter when you search for help.
+
+
+What a server offers
+
+What does a server actually offer? Three kinds of thing. Tools: things it can do, such as find an order, or check a calendar. Resources: things it can show, such as a file or a report. And prompts: ready-made requests that you can start from. Not every assistant supports all three. Tools are the common part, and they are what most people mean when they talk about a connector. The assistant reads the list of tools, and chooses one when your question needs it.
+
+
+Remote and local
+
+You will also hear remote and local. A remote server lives on the internet, at an address. You add it once, and it works on all your devices. A local server runs on your own computer. That is good for working with your own files, but it works only on that computer. The connectors you find in an assistant's directory are remote ones. If you are not a developer, remote is almost certainly what you want.
+
+
+What MCP is not
+
+It helps to know what MCP is not. It is not the AI model. It is the link between the model and a service. It does not make an answer true. The answer is only as good as the service behind it. And it is not a guarantee of safety. The standard says how to talk. It does not say whether the other side deserves your trust. That choice stays with you, for every connector you add.
+
+
+From our research: do they answer?
+
+How many of these exist, and do they work? We counted. We read more than forty-four thousand public connectors from the official registry. About nine in ten of the listed servers answered our visit. So the standard is in real use, and most of what is listed is alive. That was one read-only visit to each, and it is an open study, not a peer-reviewed one. The summary is on our research page.
+
+
+What ConnectorCrew.com does
+
+In the next episode: ChatGPT. How to add and use a connector there. A last word on who we are. ConnectorCrew.com is a free toolbox for people building MCP connectors: tools to plan, check and list one. We also keep a public directory of more than forty-four thousand public MCP connectors, read from the official registry every week. You can look up any connector there, and see its readiness score, its tools and their markings, whether it needs sign-in, and whether its owner is verified. So you can check a connector before you trust it. We publish our research openly, with the data. And if you would rather have a connector built for you, we build and test it, and hand over the code. You can set it up on your own hosting, or ask us for help.
+
+
+Try it with a free, read-only connector
+
+The quickest way to understand a connector is to ask one. Add ours to the assistant you use. It is free, read-only, and needs no sign-in. Then ask it: what can this connector do? The assistant will list the tools. That list is exactly what the assistant reads, every time, before it decides which tool to call. Once you have seen that, the words host, client, server and tool will all make sense. Two cautions. Menus and plans change, so check each company's own page before you rely on a step. And we are independent: ConnectorCrew.com is not affiliated with Anthropic, OpenAI, Google or Microsoft. Thank you for listening. You will find everything at ConnectorCrew.com.
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.

@@ -1,0 +1,48 @@
+ConnectorCrew.com: ChatGPT MCP: how to add and use a connector in ChatGPT
+Build Your Own Connector: a ConnectorCrew.com podcast, season 3, episode 3 of 10
+
+ConnectorCrew.com: ChatGPT MCP: how to add and use a connector in ChatGPT
+
+Welcome to MCP in every assistant, season three of Build Your Own Connector, a podcast from ConnectorCrew.com. This is episode three: ChatGPT MCP. How to add and use a connector in ChatGPT. A note before we start. This episode is read by a computer-generated voice, from a script written by our team. ConnectorCrew.com is a project of Secular Labs, and we are independent. We are not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory.
+
+
+What ChatGPT calls them
+
+This episode is about ChatGPT. The first thing to know is the word. In ChatGPT, a connector is called an app, or a plugin. Underneath, many of them are MCP servers: the same standard that Claude uses. A note on what you see in this episode. The steps are drawn by us. They are not screenshots, because OpenAI's brand rules ask app makers not to use ChatGPT screenshots. So follow the words, and check them against your own screen.
+
+
+Two kinds
+
+There are two kinds. Listed apps are the ones OpenAI has reviewed, and offers inside ChatGPT. Anyone whose plan includes apps can turn them on. Custom MCP servers are different. They are added by address, and OpenAI has not reviewed them. And here is the important part: on OpenAI's own help page, adding a custom server is something a workspace's admin or owner does. It is not, today, a setting for every personal account.
+
+
+Which plans can add a custom server
+
+Which plans? OpenAI's help page says that custom MCP server connections are available for Business, Enterprise and Education customers, on ChatGPT on the web. On a Business plan, only admins and owners can create and publish them for the workspace. On Enterprise and Education plans, admins and owners can too, and admins can also let chosen members create them. If you are on a personal plan and cannot find the option, this is why. Plans change, so check the page.
+
+
+The steps OpenAI gives
+
+Here are the steps, as OpenAI's help page gives them. One: open plugins. Two: select the plus button, and then add custom MCP server. Three: give it a name. Four: enter the server's public address. It must be a secure one. Five: set up sign-in, if the server needs it. Six: read the risk warning, and tick the box to say you understand. Seven: create it, and review the tools it found. OpenAI says you no longer need to turn on a developer mode first.
+
+
+What OpenAI says about safety
+
+What does OpenAI say about safety? Three things stand out on its page. You must acknowledge a risk warning for each server you add. Admins can test a connection privately, before they publish it to the whole workspace. And only admins and owners can publish. The message is clear. A custom server is your responsibility, not OpenAI's. So before you add one for your company, find out who runs it, and what its tools can do.
+
+
+Why the directories differ
+
+You may notice that a connector you use in Claude is missing from ChatGPT, or the other way round. That is normal. Each assistant reviews connectors separately, with its own rules and its own timing. Our own connector is an example. It is listed in Claude's directory. Our listing for ChatGPT is still in review, as we record this. So where a connector is not listed yet, adding it by address is the route, if your plan allows it.
+
+
+What ConnectorCrew.com does
+
+In the next episode: Gemini. How connectors work there, and who can use them today. A last word on who we are. ConnectorCrew.com is a free toolbox for people building MCP connectors: tools to plan, check and list one. We also keep a public directory of more than forty-four thousand public MCP connectors, read from the official registry every week. You can look up any connector there, and see its readiness score, its tools and their markings, whether it needs sign-in, and whether its owner is verified. So you can check a connector before you trust it. We publish our research openly, with the data. And if you would rather have a connector built for you, we build and test it, and hand over the code. You can set it up on your own hosting, or ask us for help.
+
+
+Try it with a free, read-only connector
+
+If your workspace allows custom servers, you can try this with ours. It is free, read-only, and needs no sign-in, so there is nothing to set up on the sign-in step. Add it by its address, which is on our site. Then ask what it can do, or ask what the ChatGPT directory asks of a connector. To be plain about it: our listing in ChatGPT's own directory is still in review, so you will not find us there yet. Two cautions. Menus and plans change, so check each company's own page before you rely on a step. And we are independent: ConnectorCrew.com is not affiliated with Anthropic, OpenAI, Google or Microsoft. Thank you for listening. You will find everything at ConnectorCrew.com.
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.

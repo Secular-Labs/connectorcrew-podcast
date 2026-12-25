@@ -1,0 +1,53 @@
+ConnectorCrew.com: MCP OAuth: why a connector asks you to sign in
+Build Your Own Connector: a ConnectorCrew.com podcast, season 3, episode 9 of 10
+
+ConnectorCrew.com: MCP OAuth: why a connector asks you to sign in
+
+Welcome to MCP in every assistant, season three of Build Your Own Connector, a podcast from ConnectorCrew.com. This is episode nine: MCP OAuth. Why a connector asks you to sign in. A note before we start. This episode is read by a computer-generated voice, from a script written by our team. ConnectorCrew.com is a project of Secular Labs, and we are independent. We are not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory.
+
+
+Why some ask and others do not
+
+Why do some connectors ask you to sign in, and others do not? The rule is simple. A connector that gives public information needs no sign-in. Opening hours. A public price list. The connectors in a registry. Anyone may see those. A connector that touches your account is different. Your orders. Your files. Your messages. Before it shows any of that, the service must know that it is you, and that you agree.
+
+
+What happens when you press Connect
+
+What happens when you press connect? Four steps. One: your assistant sends you to the service's own login page. Two: you sign in there, as you normally would. Three: the service asks what you allow. Four: you approve, and you are sent back to the assistant. This way of signing in has a name: OAuth. You have used it before, every time a website offered to let you sign in with another account.
+
+
+What you are approving
+
+The third step is the one that matters, and most people click through it. Read the list before you approve. Is the connector asking to read your information, or also to change it? All of it, or one part? A connector that only looks up your orders has no need to send messages for you. If the list asks for more than the job needs, stop, and look for another connector, or ask the service why.
+
+
+The assistant never sees your password
+
+Here is the good news about this way of signing in. The assistant never sees your password. You type it on the service's own page, not in the assistant. What the assistant receives is a pass. The pass is limited to what you approved. And it can be withdrawn, without changing your password. That is a great deal safer than the old way, where you had to hand your password to every program that wanted to help you.
+
+
+Why it sometimes asks again
+
+Sometimes a connector that worked yesterday asks you to sign in again today. Why? Because passes expire, on purpose. A pass that lasted forever would be dangerous if it were ever copied. Usually your assistant renews the pass quietly, and you notice nothing. Sometimes it cannot, and you are asked to sign in again. That is the system working, not a fault. If it happens every few minutes, though, the connector's maker has a problem to fix.
+
+
+How to withdraw access
+
+How do you take access away? There are two places, and it is worth knowing both. In the assistant: disconnect, or remove, the connector. In the service: look in your account settings for connected apps, or security, and remove the assistant there. The first stops the assistant from using the pass. The second cancels the pass itself. When you stop using a connector for good, do both.
+
+
+Warning signs
+
+Last, the warning signs. A login page whose address is not the service's own. Look at the address bar before you type. Being asked to paste your password, or a key, into the chat. A proper connector never needs that. And a list of permissions far wider than the job. In our own study, four in ten public connectors asked for sign-in, and nine in ten of those published it the standard way. So the standard way is normal, and anything else deserves a second look.
+
+
+What ConnectorCrew.com does
+
+In the last episode of the season: MCP versus API, and how to pick a good connector. A last word on who we are. ConnectorCrew.com is a free toolbox for people building MCP connectors: tools to plan, check and list one. We also keep a public directory of more than forty-four thousand public MCP connectors, read from the official registry every week. You can look up any connector there, and see its readiness score, its tools and their markings, whether it needs sign-in, and whether its owner is verified. So you can check a connector before you trust it. We publish our research openly, with the data. And if you would rather have a connector built for you, we build and test it, and hand over the code. You can set it up on your own hosting, or ask us for help.
+
+
+Try it with a free, read-only connector
+
+Our own connector sits on the public side of this line. It has no sign-in, because it reads only public information. So when you add it, there is no login page, nothing to approve, and nothing to withdraw later. You can also use it to look before you leap. Give it another connector's address, and ask whether that connector needs sign-in. Then you know what to expect before you press connect. Two cautions. Menus and plans change, so check each company's own page before you rely on a step. And we are independent: ConnectorCrew.com is not affiliated with Anthropic, OpenAI, Google or Microsoft. Thank you for listening. You will find everything at ConnectorCrew.com.
+
+Read by a computer-generated voice, from scripts by the ConnectorCrew.com team. ConnectorCrew.com is a project of Secular Labs and is not affiliated with Anthropic, OpenAI, Microsoft, or any other vendor or directory. A pass in our free tools is not a certification; approval stays with each directory.
